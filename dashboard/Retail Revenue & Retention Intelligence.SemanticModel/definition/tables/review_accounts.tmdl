@@ -1,0 +1,103 @@
+table review_accounts
+	lineageTag: f064f949-188f-4ceb-9f30-1822f5058713
+
+	column scoring_month
+		dataType: dateTime
+		formatString: Long Date
+		lineageTag: ca1321b3-270c-445a-99df-012f4676ef6e
+		summarizeBy: none
+		sourceColumn: scoring_month
+
+		variation Variation
+			isDefault
+			relationship: 691996e8-65dc-47e1-8d6c-717c1aeb3a39
+			defaultHierarchy: LocalDateTable_a0b8c643-0768-494a-951f-73f994e159cb.'Date Hierarchy'
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column customer_id
+		dataType: string
+		lineageTag: 110225da-8df9-4ce0-96b8-5b9dd0091adb
+		summarizeBy: none
+		sourceColumn: customer_id
+
+	column review_rank
+		dataType: int64
+		lineageTag: 1b7997a7-89c9-4da0-bdb1-5871c845450f
+		summarizeBy: sum
+		sourceColumn: review_rank
+
+		annotation SummarizationSetBy = Automatic
+
+	column inactivity_probability
+		dataType: double
+		lineageTag: fe54348a-6e78-44b0-93a9-bc1601a0a37b
+		summarizeBy: sum
+		sourceColumn: inactivity_probability
+
+		annotation SummarizationSetBy = Automatic
+
+	column days_since_last_purchase
+		dataType: double
+		lineageTag: 5e613f97-4d56-4ecd-bcfd-70642a6c88f0
+		summarizeBy: sum
+		sourceColumn: days_since_last_purchase
+
+		annotation SummarizationSetBy = Automatic
+
+	column purchase_invoices_30d
+		dataType: int64
+		lineageTag: 2f52d8b6-2425-42e1-972e-de167036f6fc
+		summarizeBy: sum
+		sourceColumn: purchase_invoices_30d
+
+		annotation SummarizationSetBy = Automatic
+
+	column purchase_invoices_90d
+		dataType: int64
+		lineageTag: 2f4b9ffa-5098-4261-b3b2-77f77aa265d4
+		summarizeBy: sum
+		sourceColumn: purchase_invoices_90d
+
+		annotation SummarizationSetBy = Automatic
+
+	column gross_purchase_sales_90d
+		dataType: decimal
+		lineageTag: a9832e82-f996-4d47-9b33-a5fbe2a9e753
+		summarizeBy: sum
+		sourceColumn: gross_purchase_sales_90d
+
+		annotation SummarizationSetBy = Automatic
+
+	column posted_merchandise_credits_90d
+		dataType: decimal
+		lineageTag: 86f0e14c-97d2-45dc-a1bb-30371ca5776a
+		summarizeBy: sum
+		sourceColumn: posted_merchandise_credits_90d
+
+		annotation SummarizationSetBy = Automatic
+
+	column in_top_10pct
+		dataType: boolean
+		lineageTag: df1418aa-dbbc-42e0-b2ed-6425478dd5ed
+		summarizeBy: none
+		sourceColumn: in_top_10pct
+
+	column in_top_20pct
+		dataType: boolean
+		lineageTag: d2e4f363-fc16-45df-8d38-ba74ad3fe6f3
+		summarizeBy: none
+		sourceColumn: in_top_20pct
+
+	partition review_accounts = m
+		mode: import
+		source =
+				ImportCsv("review_accounts.csv", {
+				    {"scoring_month", type date}, {"customer_id", type text},
+				    {"review_rank", Int64.Type}, {"inactivity_probability", type number},
+				    {"days_since_last_purchase", type number},
+				    {"purchase_invoices_30d", Int64.Type}, {"purchase_invoices_90d", Int64.Type},
+				    {"gross_purchase_sales_90d", Currency.Type},
+				    {"posted_merchandise_credits_90d", Currency.Type},
+				    {"in_top_10pct", type logical}, {"in_top_20pct", type logical}
+				})

@@ -1,0 +1,41 @@
+table evaluation_probability
+	lineageTag: e8a411c5-4d9d-4e18-8095-245e42c49e2c
+
+	column method
+		dataType: string
+		lineageTag: 42ea22dc-084b-4d5a-9a90-85938e9e0d5a
+		summarizeBy: none
+		sourceColumn: method
+
+	column brier_repeat
+		dataType: double
+		lineageTag: 68f84aa0-d458-4b88-becf-9ec2837157ef
+		summarizeBy: none
+		sourceColumn: brier_repeat
+
+	column log_loss_repeat
+		dataType: double
+		lineageTag: e85f1102-ce5a-43e7-9a60-0ec604338a42
+		summarizeBy: none
+		sourceColumn: log_loss_repeat
+
+	column mean_predicted_repeat
+		dataType: double
+		lineageTag: 66538658-e06c-47cd-9713-4b0626ef5688
+		summarizeBy: none
+		sourceColumn: mean_predicted_repeat
+
+	column observed_repeat_rate
+		dataType: double
+		lineageTag: e5413e2a-1b22-4df8-9e39-22712ff655b2
+		summarizeBy: none
+		sourceColumn: observed_repeat_rate
+
+	partition evaluation_probability = m
+		mode: import
+		source =
+				ImportCsv("evaluation_probability.csv", {
+				    {"method", type text}, {"brier_repeat", type number},
+				    {"log_loss_repeat", type number}, {"mean_predicted_repeat", type number},
+				    {"observed_repeat_rate", type number}
+				})

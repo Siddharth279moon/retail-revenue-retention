@@ -1,0 +1,7 @@
+# Direct dependency for reading the official XLSX workbook.
+openpyxl
+psycopg[binary]
+# Plotting the small SQL-derived Phase C reports.
+matplotlib
+# Phase E1 local CPU model comparison.
+scikit-learn

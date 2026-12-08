@@ -1,0 +1,21 @@
+table review_capacity
+	lineageTag: 71281df3-7c34-43e6-9287-06d8947db751
+
+	column capacity_label
+		dataType: string
+		lineageTag: f747eb82-a5af-4593-b18a-0cdd80c1c7ad
+		summarizeBy: none
+		sourceColumn: capacity_label
+
+	column capacity_fraction
+		dataType: double
+		lineageTag: 5100d4b5-182f-4418-9ac9-3c84ea524d25
+		summarizeBy: none
+		sourceColumn: capacity_fraction
+
+	partition review_capacity = m
+		mode: import
+		source =
+				ImportCsv("review_capacity.csv", {
+				    {"capacity_label", type text}, {"capacity_fraction", type number}
+				})

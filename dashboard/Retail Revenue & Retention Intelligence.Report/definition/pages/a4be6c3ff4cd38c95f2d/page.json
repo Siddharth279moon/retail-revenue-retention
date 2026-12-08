@@ -1,0 +1,8 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/page/2.1.0/schema.json",
+  "name": "a4be6c3ff4cd38c95f2d",
+  "displayName": "Historical account review",
+  "displayOption": "FitToPage",
+  "height": 1080,
+  "width": 1920
+}

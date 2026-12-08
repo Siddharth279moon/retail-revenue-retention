@@ -1,0 +1,57 @@
+table monthly_sales
+	lineageTag: ebabb59b-dfa5-46e4-bcf4-2ed4847c0a2f
+
+	column month_start
+		dataType: dateTime
+		formatString: Long Date
+		lineageTag: e1efacef-1727-438c-9675-2ebd37b80c59
+		summarizeBy: none
+		sourceColumn: month_start
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column complete_month
+		dataType: boolean
+		lineageTag: 564a0ed5-7dfe-4642-b125-b84a793017f9
+		summarizeBy: none
+		sourceColumn: complete_month
+
+	column gross_sales
+		dataType: decimal
+		lineageTag: a29836de-db14-4a2b-9564-d8d0c3150a75
+		summarizeBy: none
+		sourceColumn: gross_sales
+
+	column credit_magnitude
+		dataType: decimal
+		lineageTag: a26af2d5-df2d-4ac8-969d-b77550762649
+		summarizeBy: none
+		sourceColumn: credit_magnitude
+
+	column net_sales
+		dataType: decimal
+		lineageTag: 16062cab-1e6a-4356-ae06-2f68d6be202b
+		summarizeBy: none
+		sourceColumn: net_sales
+
+	column purchase_invoices
+		dataType: int64
+		lineageTag: f54374a3-e9ad-406f-b715-03adb16a7de7
+		summarizeBy: none
+		sourceColumn: purchase_invoices
+
+	column average_purchase_invoice_value
+		dataType: double
+		lineageTag: e6b2b6c3-5052-4811-967a-1d7594d47384
+		summarizeBy: none
+		sourceColumn: average_purchase_invoice_value
+
+	partition monthly_sales = m
+		mode: import
+		source =
+				ImportCsv("monthly_sales.csv", {
+				    {"month_start", type date}, {"complete_month", type logical},
+				    {"gross_sales", Currency.Type}, {"credit_magnitude", Currency.Type},
+				    {"net_sales", Currency.Type}, {"purchase_invoices", Int64.Type},
+				    {"average_purchase_invoice_value", type number}
+				})

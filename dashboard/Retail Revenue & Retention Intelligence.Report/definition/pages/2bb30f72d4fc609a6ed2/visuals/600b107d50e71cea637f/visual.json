@@ -1,0 +1,132 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
+  "name": "600b107d50e71cea637f",
+  "position": {
+    "x": 990,
+    "y": 535,
+    "z": 18,
+    "height": 325,
+    "width": 850,
+    "tabOrder": 18
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "drillFilterOtherVisuals": true,
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "evaluation_review"
+                    }
+                  },
+                  "Property": "scoring_month"
+                }
+              },
+              "queryRef": "evaluation_review.scoring_month",
+              "nativeQueryRef": "scoring_month",
+              "displayName": "Scoring month"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "evaluation_review"
+                    }
+                  },
+                  "Property": "method"
+                }
+              },
+              "queryRef": "evaluation_review.method",
+              "nativeQueryRef": "method",
+              "displayName": "Method"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "dim_month"
+                    }
+                  },
+                  "Property": "Monthly Review Slots"
+                }
+              },
+              "queryRef": "dim_month.Monthly Review Slots",
+              "nativeQueryRef": "Monthly Review Slots",
+              "displayName": "Review slots"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "dim_month"
+                    }
+                  },
+                  "Property": "Monthly Inactive Captured"
+                }
+              },
+              "queryRef": "dim_month.Monthly Inactive Captured",
+              "nativeQueryRef": "Monthly Inactive Captured",
+              "displayName": "Inactive captured"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "dim_month"
+                    }
+                  },
+                  "Property": "Monthly Review Precision"
+                }
+              },
+              "queryRef": "dim_month.Monthly Review Precision",
+              "nativeQueryRef": "Monthly Review Precision",
+              "displayName": "Precision"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "dim_month"
+                    }
+                  },
+                  "Property": "Monthly Background Prevalence"
+                }
+              },
+              "queryRef": "dim_month.Monthly Background Prevalence",
+              "nativeQueryRef": "Monthly Background Prevalence",
+              "displayName": "Background inactivity"
+            }
+          ]
+        }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Column": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "evaluation_review"
+                  }
+                },
+                "Property": "scoring_month"
+              }
+            },
+            "direction": "Ascending"
+          }
+        ],
+        "isDefaultSort": true
+      }
+    }
+  }
+}

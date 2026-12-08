@@ -1,0 +1,39 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
+  "name": "a7ec2f9f7248439b3a2e",
+  "position": {
+    "x": 1330,
+    "y": 805,
+    "z": 10,
+    "height": 215,
+    "width": 520,
+    "tabOrder": 10
+  },
+  "visual": {
+    "visualType": "textbox",
+    "drillFilterOtherVisuals": true,
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "Original cohort size is the denominator in each elapsed-month cell. A complete month with no observed purchase is zero; future and partial cells stay blank. First observed purchase does not prove customer acquisition, and customers can skip a month then return. The 60-day summary includes only customers with complete individual follow-up.",
+                    "textStyle": {
+                      "fontFamily": "Segoe UI",
+                      "fontSize": "18px",
+                      "color": "#354A5C"
+                    }
+                  }
+                ],
+                "horizontalTextAlignment": "left"
+              }
+            ]
+          }
+        }
+      ]
+    }
+  }
+}

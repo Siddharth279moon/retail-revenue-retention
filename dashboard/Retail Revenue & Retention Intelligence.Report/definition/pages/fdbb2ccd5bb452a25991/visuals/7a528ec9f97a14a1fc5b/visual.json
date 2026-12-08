@@ -1,0 +1,38 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
+  "name": "7a528ec9f97a14a1fc5b",
+  "position": {
+    "x": 1160,
+    "y": 165,
+    "z": 5,
+    "height": 165,
+    "width": 345,
+    "tabOrder": 5
+  },
+  "visual": {
+    "visualType": "cardVisual",
+    "drillFilterOtherVisuals": true,
+    "query": {
+      "queryState": {
+        "Data": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "dim_month"
+                    }
+                  },
+                  "Property": "Purchase Invoice Count"
+                }
+              },
+              "queryRef": "dim_month.Purchase Invoice Count",
+              "nativeQueryRef": "Purchase Invoice Count"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

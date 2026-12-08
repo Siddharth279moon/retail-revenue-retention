@@ -1,0 +1,136 @@
+{
+  "version": "phase_e2_v1",
+  "evaluation_kind": "one reserved historical-test evaluation of E1 training-fitted artifacts",
+  "selected_candidate": "full_logistic_c0.1",
+  "selected_configuration": {
+    "family": "full_logistic",
+    "C": 0.1,
+    "max_iter": 1000,
+    "random_seed": 2026,
+    "class_weight": null,
+    "preprocessing": "embedded in the saved fitted Pipeline; no E2 fitting"
+  },
+  "recency_logistic_candidate": "recency_logistic_c0.1",
+  "constant_repeat_probability": 0.4558996012197983,
+  "workbook_sha256": "bcbe73b35f5b7babf197fb0cb983a11f5d9ff929078d4aa53d171b1f2df2e980",
+  "phase_d_manifest": "reports/phase_d_manifest.json",
+  "phase_d_split_config": "config/phase_d_splits_v1.json",
+  "phase_e1_model_manifest": "reports/phase_e1_model_manifest.json",
+  "phase_e1_selection": "reports/phase_e1_results.json",
+  "phase_e1_plan": "config/phase_e1_evaluation_v1.json",
+  "train_months": [
+    "2010-04-01", "2010-05-01", "2010-06-01", "2010-07-01",
+    "2010-08-01", "2010-09-01", "2010-10-01", "2010-11-01",
+    "2010-12-01", "2011-01-01", "2011-02-01", "2011-03-01"
+  ],
+  "validation_months": ["2011-05-01", "2011-06-01"],
+  "test_months": ["2011-08-01", "2011-09-01", "2011-10-01"],
+  "expected_export_rows": 35507,
+  "expected_test_rows": 6083,
+  "expected_test_rows_by_month": {
+    "2011-08-01": 2019,
+    "2011-09-01": 1919,
+    "2011-10-01": 2145
+  },
+  "expected_export_columns": [
+    "split_name", "customer_id", "scoring_at",
+    "days_since_last_purchase", "purchase_invoices_30d",
+    "purchase_invoices_60d", "purchase_invoices_90d",
+    "gross_purchase_sales_30d", "gross_purchase_sales_60d",
+    "gross_purchase_sales_90d", "average_purchase_invoice_value_90d",
+    "distinct_products_90d", "days_since_first_observed_purchase",
+    "typical_purchase_gap_days", "purchase_gap_observations",
+    "posted_merchandise_credits_90d", "repeat_purchase_60d"
+  ],
+  "predictor_allowlist": [
+    "days_since_last_purchase", "purchase_invoices_30d",
+    "purchase_invoices_60d", "purchase_invoices_90d",
+    "gross_purchase_sales_30d", "gross_purchase_sales_60d",
+    "gross_purchase_sales_90d", "average_purchase_invoice_value_90d",
+    "distinct_products_90d", "days_since_first_observed_purchase",
+    "typical_purchase_gap_days", "purchase_gap_observations",
+    "posted_merchandise_credits_90d"
+  ],
+  "primary_metric": "equal-month mean precision at top 10% inactivity review",
+  "primary_comparison": "selected full logistic minus descending-recency rule",
+  "probability_benchmarks": ["recency_logistic_c0.1", "constant"],
+  "review_fractions": [0.1, 0.2],
+  "fixed_review_counts": [100, 500],
+  "review_count_rule": "max(1, floor(fraction * eligible accounts)) within scoring month",
+  "ranking_tie_break": "customer_id ascending as metadata",
+  "secondary_metrics": [
+    "per-month precision, recall, prevalence, lift, and reviewed accounts that purchased",
+    "pooled review metrics with budget weighting",
+    "top-20%, top-100, and top-500 precision and recall",
+    "average precision for repeat purchase and inactivity",
+    "Brier score and log loss for probability methods",
+    "mean predicted versus observed repeat rate and calibration"
+  ],
+  "calibration": {
+    "procedure": "Phase E1 equal-count bins sorted by predicted repeat-purchase probability",
+    "bins": 10,
+    "constant_probability": "one bin",
+    "bin_counts": "record every bin count; do not tune bins from test plot"
+  },
+  "uncertainty": {
+    "procedure": "Phase E1 paired customer-cluster bootstrap; keep all monthly rows of each sampled customer together and keep repeated draws as separate copies",
+    "replicates": 400,
+    "random_seed": 2026,
+    "interval": "2.5th and 97.5th percentiles of the selected-minus-recency equal-month precision difference",
+    "scope": "exploratory and conditional on fitted models and these three historical months"
+  },
+  "frozen_inputs": {
+    "selected_model": {
+      "path": "data/processed/phase_e1/full_logistic_c0.1.joblib",
+      "sha256": "435f7ffb414c71718133c07599b80a326a7c578594b0a0e140ea5de691dbc356"
+    },
+    "recency_logistic_model": {
+      "path": "data/processed/phase_e1/recency_logistic_c0.1.joblib",
+      "sha256": "61a9b30030503a9b1b4b86eed31daa77f753bcecfb0f6599c607b955aa309b21"
+    },
+    "snapshot_export": {
+      "path": "data/processed/phase_d_model_export.csv",
+      "sha256": "123051237778e7e09bccf20014bc89b838bc6c04e5206a15802161e00ea52e35"
+    },
+    "phase_d_manifest": {
+      "path": "reports/phase_d_manifest.json",
+      "sha256": "6dad8752d5270583fcd4530477d3b426b8d806b746fdfd3c5c9e5b2104a1ef9b"
+    },
+    "phase_d_splits": {
+      "path": "config/phase_d_splits_v1.json",
+      "sha256": "9839bd222e0cffa3e4bf63c046b9adcdd203e7ac9b443cda1d50a8991877fde9"
+    },
+    "phase_e1_plan": {
+      "path": "config/phase_e1_evaluation_v1.json",
+      "sha256": "1f2fb11322a0ebcc747c4e13e8b3d25053269dfedfb8d7277838ac8fb72fef55"
+    },
+    "phase_e1_model_manifest": {
+      "path": "reports/phase_e1_model_manifest.json",
+      "sha256": "93a04079007eaf651a470fbf0d196fdfa324a0576b5308926284a28b5401ee97"
+    },
+    "phase_e1_selection": {
+      "path": "reports/phase_e1_results.json",
+      "sha256": "b42a5ec66518b843320ac0e171a52d663165b065b0205a6074cd08980053bf61"
+    },
+    "source_manifest": {
+      "path": "docs/source_manifest.json",
+      "sha256": "f5ddbbdd728c7b4e3add4515f2be28b35757b220ef9722969bfdc0f630319f7e"
+    },
+    "requirements_lock": {
+      "path": "requirements.lock.txt",
+      "sha256": "5e7ff2c059c905fed2c750281c5f9afefcf7b951668286e62d04baef8bf45d9f"
+    },
+    "metrics_code": {
+      "path": "src/phase_e1_metrics.py",
+      "sha256": "ca5bfc41f17e622a0b1949b750232a10c509b2cf178b84c1c2ce1b7f03ef5b2a"
+    },
+    "e1_runner_code": {
+      "path": "src/run_phase_e1.py",
+      "sha256": "3208456acdbfa0f0c140a6d009c07f5fa6dd71c3eda4c0a51e3fc777a0ea825d"
+    },
+    "e2_runner_code": {
+      "path": "src/run_phase_e2.py",
+      "sha256": "edffefd13ce27f97c282261dbd6bd6685a5c74869d37f6d430f1988568013331"
+    }
+  }
+}

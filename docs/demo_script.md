@@ -1,0 +1,13 @@
+# Two-minute project demonstration script
+
+**0:00–0:20 — Business question.** “An online retailer wanted a reliable view of sales, repeat purchasing, posted credits, and dependence on large customers. Its customer team could review only a limited set of accounts, so I also tested whether a historical inactivity ranking improved on a simple recency rule.”
+
+**0:20–0:45 — Governed data.** “I retained the original UCI Online Retail II workbook and every raw row. The two workbook sheets overlap in December 2010; a documented multiset check supports selecting the second sheet for that month. SQL then separates eligible purchases, supported posted credits, and unresolved adjustments. Missing customer IDs stay in retailer-level sales and are excluded from customer-level analysis.” Show `docs/source_selection.md`, `docs/metric_definitions.md`, and a small saved figure or table.
+
+**0:45–1:10 — Business findings.** “In matched January–November windows, gross merchandise purchases rose 2.89% from 2010 to 2011, while posted credit magnitude rose 29.62%; net merchandise sales rose 2.19%. Identified customer purchase value was nearly flat, invoice frequency per active customer fell, and identified sales coverage fell from 89.04% to 86.51%. The top 1% of identified customers' purchase share rose from 28.18% to 30.92%.” Show `reports/business_findings.md` or its saved figures. These are descriptions, not causal explanations.
+
+**1:10–1:40 — Model evaluation.** “At each historical month start I built customer features only from prior purchases and kept the following 60-day outcome separate. A validation-selected logistic model beat a recency ranking in the reserved August–October 2011 test: equal-month precision among the top 10% ranked for inactivity was 76.87% versus 57.58%, a +19.28-point difference. It is a ranking result, not evidence that outreach works; the raw probabilities also underpredicted the observed repeat rate.” Show the saved `reports/figures/phase_e2_review_precision.png` and model card.
+
+**1:40–2:00 — Decision and status.** “The recommendation is to investigate ID capture, large-account concentration, purchase cadence, and credit postings, then run a properly randomized outreach experiment if contact permissions and sufficient unique customers exist. A four-page Power BI project has been authored from governed exports. **Its final visual rendering and slicer behavior are pending verification**, so I would show the saved report definitions and verification checklist rather than claim a finished interactive dashboard.”
+
+This is a speaking outline. No recording or verified dashboard walkthrough exists.

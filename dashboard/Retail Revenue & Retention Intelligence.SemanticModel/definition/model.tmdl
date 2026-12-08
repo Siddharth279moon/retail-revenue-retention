@@ -1,0 +1,36 @@
+model Model
+	culture: en-IN
+	defaultPowerBIDataSourceVersion: powerBI_V3
+	sourceQueryCulture: en-IN
+	valueFilterBehavior: independent
+	dataAccessOptions
+		legacyRedirects
+		returnErrorValuesAsNull
+
+annotation __PBI_TimeIntelligenceEnabled = 1
+
+annotation PBI_ProTooling = ["DevMode"]
+
+annotation PBI_QueryOrder = ["cohort_repeat_60d","cohort_retention","cohort_sizes","customer_concentration","dashboard_refresh","dim_month","evaluation_interval","evaluation_probability","evaluation_review","monthly_sales","review_accounts","review_capacity","sales_coverage","ExportFolder","ImportCsv"]
+
+ref table dim_month
+ref table cohort_repeat_60d
+ref table cohort_retention
+ref table cohort_sizes
+ref table customer_concentration
+ref table dashboard_refresh
+ref table evaluation_interval
+ref table evaluation_probability
+ref table evaluation_review
+ref table monthly_sales
+ref table review_accounts
+ref table review_capacity
+ref table sales_coverage
+ref table DateTableTemplate_6e15c5fd-2306-4474-9829-6cfc3214e937
+ref table LocalDateTable_e7e20586-80ba-4ee1-83b0-912f07bcb594
+ref table LocalDateTable_574c9de1-c289-43b4-af7f-5e1c97a04845
+ref table LocalDateTable_156d2a79-0099-4b4c-83ef-e5fd4894c926
+ref table LocalDateTable_6bc4bef3-e168-43f9-b508-2b104f23fe5f
+ref table LocalDateTable_a0b8c643-0768-494a-951f-73f994e159cb
+
+ref cultureInfo en-IN

@@ -1,0 +1,38 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
+  "name": "4ca0040febccae2008fe",
+  "position": {
+    "x": 1090,
+    "y": 325,
+    "z": 12,
+    "height": 145,
+    "width": 245,
+    "tabOrder": 12
+  },
+  "visual": {
+    "visualType": "cardVisual",
+    "drillFilterOtherVisuals": true,
+    "query": {
+      "queryState": {
+        "Data": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "dim_month"
+                    }
+                  },
+                  "Property": "Selected Log Loss"
+                }
+              },
+              "queryRef": "dim_month.Selected Log Loss",
+              "nativeQueryRef": "Selected Log Loss"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

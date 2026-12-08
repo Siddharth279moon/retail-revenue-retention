@@ -1,0 +1,38 @@
+table cohort_sizes
+	lineageTag: 94d5023f-3476-4686-8416-efc5039b2424
+
+	column cohort_month
+		dataType: dateTime
+		formatString: Long Date
+		lineageTag: 4f4a0af5-ec13-4f2c-bbcb-d367d0e93982
+		summarizeBy: none
+		sourceColumn: cohort_month
+
+		variation Variation
+			isDefault
+			relationship: aeb1e360-4957-42a6-bfcf-dae48ddd4472
+			defaultHierarchy: LocalDateTable_156d2a79-0099-4b4c-83ef-e5fd4894c926.'Date Hierarchy'
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column cohort_size
+		dataType: int64
+		lineageTag: b8970c2c-6d76-4b1b-8622-e54c24c3255d
+		summarizeBy: sum
+		sourceColumn: cohort_size
+
+		annotation SummarizationSetBy = Automatic
+
+	column cohort_note
+		dataType: string
+		lineageTag: ff32b55a-a651-4347-ae97-df9b30c8e15b
+		summarizeBy: none
+		sourceColumn: cohort_note
+
+	partition cohort_sizes = m
+		mode: import
+		source =
+				ImportCsv("cohort_sizes.csv", {
+				    {"cohort_month", type date}, {"cohort_size", Int64.Type},
+				    {"cohort_note", type text}
+				})

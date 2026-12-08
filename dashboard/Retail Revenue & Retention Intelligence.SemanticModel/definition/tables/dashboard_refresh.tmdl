@@ -1,0 +1,12 @@
+table dashboard_refresh
+	lineageTag: 191c99c5-3e6c-43d7-a8ac-67bbfb3a8337
+
+	column exported_at_utc
+		dataType: string
+		lineageTag: 50b248aa-83fb-4101-82c2-11ec504a3f2f
+		summarizeBy: none
+		sourceColumn: exported_at_utc
+
+	partition dashboard_refresh = m
+		mode: import
+		source = ImportCsv("dashboard_refresh.csv", {{"exported_at_utc", type text}})

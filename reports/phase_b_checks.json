@@ -1,0 +1,254 @@
+[
+  {
+    "check": "raw minus overlap rows",
+    "passed": true,
+    "observed": "1044848",
+    "expected": "1044848"
+  },
+  {
+    "check": "raw minus overlap amount",
+    "passed": true,
+    "observed": "18909762.118",
+    "expected": "18909762.118"
+  },
+  {
+    "check": "verified expected canonical rows",
+    "passed": true,
+    "observed": "1044848",
+    "expected": "1044848"
+  },
+  {
+    "check": "excluded overlap occurrences",
+    "passed": true,
+    "observed": "22523",
+    "expected": "22523"
+  },
+  {
+    "check": "selected first-sheet rows",
+    "passed": true,
+    "observed": "502938",
+    "expected": "502938"
+  },
+  {
+    "check": "selected second-sheet rows",
+    "passed": true,
+    "observed": "541910",
+    "expected": "541910"
+  },
+  {
+    "check": "active workbook only",
+    "passed": true,
+    "observed": "0",
+    "expected": "0"
+  },
+  {
+    "check": "source date boundaries",
+    "passed": true,
+    "observed": "0",
+    "expected": "0"
+  },
+  {
+    "check": "known category set",
+    "passed": true,
+    "observed": "True",
+    "expected": "True"
+  },
+  {
+    "check": "category row partition",
+    "passed": true,
+    "observed": "1044848",
+    "expected": "1044848"
+  },
+  {
+    "check": "category amount partition",
+    "passed": true,
+    "observed": "18909762.118",
+    "expected": "18909762.118"
+  },
+  {
+    "check": "purchase precedence",
+    "passed": true,
+    "observed": "0",
+    "expected": "0"
+  },
+  {
+    "check": "credit precedence",
+    "passed": true,
+    "observed": "0",
+    "expected": "0"
+  },
+  {
+    "check": "zero-value precedence",
+    "passed": true,
+    "observed": "0",
+    "expected": "0"
+  },
+  {
+    "check": "non-merchandise mapping",
+    "passed": true,
+    "observed": "0",
+    "expected": "0"
+  },
+  {
+    "check": "unprefixed zero-price negative rows",
+    "passed": true,
+    "observed": "0",
+    "expected": "0"
+  },
+  {
+    "check": "included plus excluded amount",
+    "passed": true,
+    "observed": "18909762.118",
+    "expected": "18909762.118"
+  },
+  {
+    "check": "invoice line count",
+    "passed": true,
+    "observed": "1044848",
+    "expected": "1044848"
+  },
+  {
+    "check": "invoice signed amount",
+    "passed": true,
+    "observed": "18909762.118",
+    "expected": "18909762.118"
+  },
+  {
+    "check": "invoice gross amount",
+    "passed": true,
+    "observed": "19700954.457",
+    "expected": "19700954.457"
+  },
+  {
+    "check": "invoice credit amount",
+    "passed": true,
+    "observed": "-719692.94",
+    "expected": "-719692.94"
+  },
+  {
+    "check": "monthly rows",
+    "passed": true,
+    "observed": "1044848",
+    "expected": "1044848"
+  },
+  {
+    "check": "monthly signed amount",
+    "passed": true,
+    "observed": "18909762.118",
+    "expected": "18909762.118"
+  },
+  {
+    "check": "monthly gross amount",
+    "passed": true,
+    "observed": "19700954.457",
+    "expected": "19700954.457"
+  },
+  {
+    "check": "monthly credit amount",
+    "passed": true,
+    "observed": "-719692.94",
+    "expected": "-719692.94"
+  },
+  {
+    "check": "monthly net merchandise amount",
+    "passed": true,
+    "observed": "18981261.517",
+    "expected": "18981261.517"
+  },
+  {
+    "check": "monthly eligible purchase invoices",
+    "passed": true,
+    "observed": "39516",
+    "expected": "39516"
+  },
+  {
+    "check": "missing-ID financial rows retained",
+    "passed": true,
+    "observed": "235287",
+    "expected": "235287"
+  },
+  {
+    "check": "classified source-row key",
+    "passed": true,
+    "observed": "1044848",
+    "expected": "1044848"
+  },
+  {
+    "check": "canonical duplicate excess",
+    "passed": true,
+    "observed": "11812",
+    "expected": "11812"
+  },
+  {
+    "check": "invoice key",
+    "passed": true,
+    "observed": "53628",
+    "expected": "53628"
+  },
+  {
+    "check": "invoice timestamp conflicts",
+    "passed": true,
+    "observed": "83",
+    "expected": "83"
+  },
+  {
+    "check": "invoice customer conflicts",
+    "passed": true,
+    "observed": "0",
+    "expected": "0"
+  },
+  {
+    "check": "product key",
+    "passed": true,
+    "observed": "5304",
+    "expected": "5304"
+  },
+  {
+    "check": "customer key",
+    "passed": true,
+    "observed": "5942",
+    "expected": "5942"
+  },
+  {
+    "check": "calendar key",
+    "passed": true,
+    "observed": "739",
+    "expected": "739"
+  },
+  {
+    "check": "dimension join rows",
+    "passed": true,
+    "observed": "1044848",
+    "expected": "1044848"
+  },
+  {
+    "check": "dimension join signed amount",
+    "passed": true,
+    "observed": "18909762.118",
+    "expected": "18909762.118"
+  },
+  {
+    "check": "customer purchase history key",
+    "passed": true,
+    "observed": "36594",
+    "expected": "36594"
+  },
+  {
+    "check": "customer history rollup",
+    "passed": true,
+    "observed": "36594",
+    "expected": "36594"
+  },
+  {
+    "check": "customer history amount",
+    "passed": true,
+    "observed": "17124940.997",
+    "expected": "17124940.997"
+  },
+  {
+    "check": "duplicate rank count",
+    "passed": true,
+    "observed": "11812",
+    "expected": "11812"
+  }
+]

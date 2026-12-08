@@ -1,0 +1,39 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
+  "name": "482a0ebff2840336bbab",
+  "position": {
+    "x": 50,
+    "y": 955,
+    "z": 9,
+    "height": 95,
+    "width": 1820,
+    "tabOrder": 9
+  },
+  "visual": {
+    "visualType": "textbox",
+    "drillFilterOtherVisuals": true,
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "10% and 20% are evaluated monthly slot options, not staffing commitments. Ranking uses descending estimated inactivity probability, then customer ID ascending. All displayed attributes end before scoring. No future purchase outcome appears on this page; a high score does not show that outreach will help.",
+                    "textStyle": {
+                      "fontFamily": "Segoe UI",
+                      "fontSize": "18px",
+                      "color": "#354A5C"
+                    }
+                  }
+                ],
+                "horizontalTextAlignment": "left"
+              }
+            ]
+          }
+        }
+      ]
+    }
+  }
+}

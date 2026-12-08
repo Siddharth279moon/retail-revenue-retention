@@ -1,0 +1,91 @@
+{
+  "plan_sha256": "1f2fb11322a0ebcc747c4e13e8b3d25053269dfedfb8d7277838ac8fb72fef55",
+  "phase_d_manifest_sha256": "6dad8752d5270583fcd4530477d3b426b8d806b746fdfd3c5c9e5b2104a1ef9b",
+  "phase_d_export_sha256": "123051237778e7e09bccf20014bc89b838bc6c04e5206a15802161e00ea52e35",
+  "runner_sha256": "3208456acdbfa0f0c140a6d009c07f5fa6dd71c3eda4c0a51e3fc777a0ea825d",
+  "metrics_sha256": "ca5bfc41f17e622a0b1949b750232a10c509b2cf178b84c1c2ce1b7f03ef5b2a",
+  "requirements_lock_sha256": "5e7ff2c059c905fed2c750281c5f9afefcf7b951668286e62d04baef8bf45d9f",
+  "python_version": "3.13.7",
+  "sklearn_version": "1.9.1",
+  "numpy_version": "2.5.5",
+  "joblib_version": "1.6.0",
+  "predictor_allowlist": [
+    "days_since_last_purchase",
+    "purchase_invoices_30d",
+    "purchase_invoices_60d",
+    "purchase_invoices_90d",
+    "gross_purchase_sales_30d",
+    "gross_purchase_sales_60d",
+    "gross_purchase_sales_90d",
+    "average_purchase_invoice_value_90d",
+    "distinct_products_90d",
+    "days_since_first_observed_purchase",
+    "typical_purchase_gap_days",
+    "purchase_gap_observations",
+    "posted_merchandise_credits_90d"
+  ],
+  "fit_split": "train",
+  "fit_rows": 25578,
+  "validation_rows": 3846,
+  "test_rows_parsed": 0,
+  "artifacts": {
+    "recency_logistic_c0.1": {
+      "path": "data/processed/phase_e1/recency_logistic_c0.1.joblib",
+      "sha256": "61a9b30030503a9b1b4b86eed31daa77f753bcecfb0f6599c607b955aa309b21",
+      "fit_split": "train",
+      "fit_rows": 25578
+    },
+    "recency_logistic_c1": {
+      "path": "data/processed/phase_e1/recency_logistic_c1.joblib",
+      "sha256": "e495af0a649f92a9c272d01a22c187965252d2a102246ec677a24f9634cf6799",
+      "fit_split": "train",
+      "fit_rows": 25578
+    },
+    "recency_logistic_c10": {
+      "path": "data/processed/phase_e1/recency_logistic_c10.joblib",
+      "sha256": "5ad6525e08a2fde2972b972e53b6af9b5656dc8145a3ad31db05ce9b8c64d5cb",
+      "fit_split": "train",
+      "fit_rows": 25578
+    },
+    "full_logistic_c0.1": {
+      "path": "data/processed/phase_e1/full_logistic_c0.1.joblib",
+      "sha256": "435f7ffb414c71718133c07599b80a326a7c578594b0a0e140ea5de691dbc356",
+      "fit_split": "train",
+      "fit_rows": 25578
+    },
+    "full_logistic_c1": {
+      "path": "data/processed/phase_e1/full_logistic_c1.joblib",
+      "sha256": "8c8e9ca9f96510079d1232489a04ad851c613ee131be3e9694d309755c606f45",
+      "fit_split": "train",
+      "fit_rows": 25578
+    },
+    "full_logistic_c10": {
+      "path": "data/processed/phase_e1/full_logistic_c10.joblib",
+      "sha256": "f29ffb0a3193b3ef65d32611e1ec2c1841fef8ab4dee62a40d73ce3487304922",
+      "fit_split": "train",
+      "fit_rows": 25578
+    },
+    "hist_gradient_boosting_1": {
+      "path": "data/processed/phase_e1/hist_gradient_boosting_1.joblib",
+      "sha256": "fa1559d72ed155667c0b4babac0c4ec3b7a233f22c77893b91796e83c21ae86a",
+      "fit_split": "train",
+      "fit_rows": 25578
+    },
+    "hist_gradient_boosting_2": {
+      "path": "data/processed/phase_e1/hist_gradient_boosting_2.joblib",
+      "sha256": "c5df3178a9cadfe14c453f8458fce66a69b48899651d41c8ae4ca0979ec4e2e6",
+      "fit_split": "train",
+      "fit_rows": 25578
+    },
+    "hist_gradient_boosting_3": {
+      "path": "data/processed/phase_e1/hist_gradient_boosting_3.joblib",
+      "sha256": "3bb226eeca524cb206302bb662819026348608b35657ce8f83d3d495456b57c5",
+      "fit_split": "train",
+      "fit_rows": 25578
+    }
+  },
+  "validation_predictions_path": "data/processed/phase_e1/validation_predictions.csv",
+  "validation_predictions_sha256": "8a3a01d1571514f70b907b5ad9d3f50c25d3b418c672c01d1b2706bc9bb225a3",
+  "comparison_sha256": "5943d0f045efc045e9eb9c2213052d39f4e17b40dd3ee54631698f1cf654931b",
+  "monthly_sha256": "cd1815e0c13f5e5bdb3f1202b7490c673dfb990b41b200c2067377e3fa0d550a"
+}

@@ -1,0 +1,31 @@
+table sales_coverage
+	lineageTag: c3b4b027-0851-4ed6-9efe-29ba6b7e0d35
+
+	column month_start
+		dataType: dateTime
+		formatString: Long Date
+		lineageTag: b11738c6-62eb-45c5-9b6a-13a37d327059
+		summarizeBy: none
+		sourceColumn: month_start
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column id_status
+		dataType: string
+		lineageTag: 0f021f7a-901d-48be-aafe-d53f35f18a17
+		summarizeBy: none
+		sourceColumn: id_status
+
+	column gross_sales
+		dataType: decimal
+		lineageTag: 221217a8-efd8-4f1b-8550-2e12e5df7070
+		summarizeBy: none
+		sourceColumn: gross_sales
+
+	partition sales_coverage = m
+		mode: import
+		source =
+				ImportCsv("sales_coverage.csv", {
+				    {"month_start", type date}, {"id_status", type text},
+				    {"gross_sales", Currency.Type}
+				})

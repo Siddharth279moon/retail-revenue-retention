@@ -1,0 +1,171 @@
+{
+  "checks": [
+    {
+      "check": "25 canonical posting months",
+      "passed": true,
+      "detail": "25"
+    },
+    {
+      "check": "only December 2011 is partial",
+      "passed": true,
+      "detail": "['2011-12-01']"
+    },
+    {
+      "check": "December 2010 is complete",
+      "passed": true,
+      "detail": "2010-12-01"
+    },
+    {
+      "check": "partial months have no ordinary growth comparisons",
+      "passed": true,
+      "detail": "December 2011 growth fields blank"
+    },
+    {
+      "check": "first-month MoM and first-year YoY absent",
+      "passed": true,
+      "detail": "unobserved comparison periods blank"
+    },
+    {
+      "check": "monthly totals equal Phase B gross, credits, net and invoice count",
+      "passed": true,
+      "detail": "gross=19700954.457; credits=719692.94; net=18981261.517; invoices=39516"
+    },
+    {
+      "check": "each month reconciles gross, credit and net",
+      "passed": true,
+      "detail": "25 monthly identities"
+    },
+    {
+      "check": "identified plus unidentified gross equals all gross",
+      "passed": true,
+      "detail": "25 monthly identities"
+    },
+    {
+      "check": "missing-ID gross equals Phase B",
+      "passed": true,
+      "detail": "all posting months"
+    },
+    {
+      "check": "identified purchase identity",
+      "passed": true,
+      "detail": "25 monthly products; numeric division precision tolerance \u00a30.000001"
+    },
+    {
+      "check": "identified invoices do not exceed all purchase invoices",
+      "passed": true,
+      "detail": "same monthly purchase populations"
+    },
+    {
+      "check": "one stable denominator per cohort",
+      "passed": true,
+      "detail": "25 monthly cohorts"
+    },
+    {
+      "check": "one matrix row per cohort and month index",
+      "passed": true,
+      "detail": "625"
+    },
+    {
+      "check": "cohort members sum to Phase B identified customers",
+      "passed": true,
+      "detail": "5,852 identified customers"
+    },
+    {
+      "check": "activity within original cohort size",
+      "passed": true,
+      "detail": "all fully observable cells"
+    },
+    {
+      "check": "fully observable cohort cells have numeric activity, including possible zeroes",
+      "passed": true,
+      "detail": "no fully observable cell is silently blank; this dataset has no zero-activity complete cells"
+    },
+    {
+      "check": "future and partial cohort cells are blank",
+      "passed": true,
+      "detail": "unobserved cells carry no result"
+    },
+    {
+      "check": "cohort month zero is all members where complete",
+      "passed": true,
+      "detail": "first observed purchase counts as activity"
+    },
+    {
+      "check": "earliest cohort marked left-censored",
+      "passed": true,
+      "detail": "December 2009"
+    },
+    {
+      "check": "partial acquisition month marked",
+      "passed": true,
+      "detail": "December 2011"
+    },
+    {
+      "check": "repeat cohorts reconcile to first-observed cohorts",
+      "passed": true,
+      "detail": "25 cohort denominators"
+    },
+    {
+      "check": "repeat follow-up partitions every cohort",
+      "passed": true,
+      "detail": "eligible plus ineligible = original cohort"
+    },
+    {
+      "check": "repeat share uses only complete follow-up",
+      "passed": true,
+      "detail": "eligible cohort denominator"
+    },
+    {
+      "check": "concentration covers complete months only",
+      "passed": true,
+      "detail": "24"
+    },
+    {
+      "check": "concentration join preserves gross amounts",
+      "passed": true,
+      "detail": "24 months; no ranking join multiplication"
+    },
+    {
+      "check": "matched-period concentration reconciles",
+      "passed": true,
+      "detail": "2010 and 2011 January\u2013November"
+    },
+    {
+      "check": "account review uses 2011-12-01 cutoff and unique identified accounts",
+      "passed": true,
+      "detail": "50 displayed candidates"
+    },
+    {
+      "check": "account-review rule holds",
+      "passed": true,
+      "detail": "historical >=2, preceding >=2, recent <= half"
+    },
+    {
+      "check": "account-review full candidate count is consistent",
+      "passed": true,
+      "detail": "50 displayed rows; 350 total candidates"
+    },
+    {
+      "check": "canonical date bounds",
+      "passed": true,
+      "detail": "2009-12-01 07:45:00 through 2011-12-09 12:50:00"
+    },
+    {
+      "check": "purchase history has one row per customer and invoice",
+      "passed": true,
+      "detail": "36594 history rows; 5852 customers"
+    },
+    {
+      "check": "60-day eligibility independently matches first-purchase timestamps",
+      "passed": true,
+      "detail": "all 25 cohorts; inclusive 60-day end <= final observed timestamp"
+    },
+    {
+      "check": "cohort membership unique in governed customer summary",
+      "passed": true,
+      "detail": "one row per identified customer"
+    }
+  ],
+  "passed": 33,
+  "failed": 0
+}

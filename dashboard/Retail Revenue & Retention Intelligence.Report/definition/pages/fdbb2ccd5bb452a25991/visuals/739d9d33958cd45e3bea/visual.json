@@ -1,0 +1,38 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
+  "name": "739d9d33958cd45e3bea",
+  "position": {
+    "x": 790,
+    "y": 165,
+    "z": 4,
+    "height": 165,
+    "width": 345,
+    "tabOrder": 4
+  },
+  "visual": {
+    "visualType": "cardVisual",
+    "drillFilterOtherVisuals": true,
+    "query": {
+      "queryState": {
+        "Data": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "dim_month"
+                    }
+                  },
+                  "Property": "Net Merchandise Sales"
+                }
+              },
+              "queryRef": "dim_month.Net Merchandise Sales",
+              "nativeQueryRef": "Net Merchandise Sales"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

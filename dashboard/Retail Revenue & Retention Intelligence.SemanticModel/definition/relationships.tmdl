@@ -1,0 +1,44 @@
+relationship dim_month_monthly_sales
+	fromColumn: monthly_sales.month_start
+	toColumn: dim_month.month_start
+
+relationship dim_month_sales_coverage
+	fromColumn: sales_coverage.month_start
+	toColumn: dim_month.month_start
+
+relationship dim_month_customer_concentration
+	fromColumn: customer_concentration.month_start
+	toColumn: dim_month.month_start
+
+relationship cohort_sizes_cohort_retention
+	fromColumn: cohort_retention.cohort_month
+	toColumn: cohort_sizes.cohort_month
+
+relationship cohort_sizes_cohort_repeat_60d
+	fromColumn: cohort_repeat_60d.cohort_month
+	toColumn: cohort_sizes.cohort_month
+
+relationship 3f3ee122-4906-4697-b834-387f870cea7b
+	joinOnDateBehavior: datePartOnly
+	fromColumn: dim_month.month_start
+	toColumn: LocalDateTable_e7e20586-80ba-4ee1-83b0-912f07bcb594.Date
+
+relationship a639e062-39ae-42c3-8f06-81f8e63f1a4e
+	joinOnDateBehavior: datePartOnly
+	fromColumn: cohort_retention.activity_month
+	toColumn: LocalDateTable_574c9de1-c289-43b4-af7f-5e1c97a04845.Date
+
+relationship aeb1e360-4957-42a6-bfcf-dae48ddd4472
+	joinOnDateBehavior: datePartOnly
+	fromColumn: cohort_sizes.cohort_month
+	toColumn: LocalDateTable_156d2a79-0099-4b4c-83ef-e5fd4894c926.Date
+
+relationship e7dad1d3-e7bf-4f95-b3df-e1bb26b2cf5d
+	joinOnDateBehavior: datePartOnly
+	fromColumn: evaluation_review.scoring_month
+	toColumn: LocalDateTable_6bc4bef3-e168-43f9-b508-2b104f23fe5f.Date
+
+relationship 691996e8-65dc-47e1-8d6c-717c1aeb3a39
+	joinOnDateBehavior: datePartOnly
+	fromColumn: review_accounts.scoring_month
+	toColumn: LocalDateTable_a0b8c643-0768-494a-951f-73f994e159cb.Date

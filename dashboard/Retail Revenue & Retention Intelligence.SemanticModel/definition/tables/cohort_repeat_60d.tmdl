@@ -1,0 +1,50 @@
+table cohort_repeat_60d
+	lineageTag: f1af9a57-8711-4c92-8e49-54ff703cf573
+
+	column cohort_month
+		dataType: dateTime
+		formatString: Long Date
+		lineageTag: cf30ec7d-bd69-4e1e-91a4-84adb37c18f3
+		summarizeBy: none
+		sourceColumn: cohort_month
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column first_observed_customers
+		dataType: int64
+		lineageTag: 7c5b8a7a-3825-44db-b938-a9e6ca549bac
+		summarizeBy: none
+		sourceColumn: first_observed_customers
+
+	column eligible_complete_follow_up
+		dataType: int64
+		lineageTag: 7755d0f0-9a96-42db-bc19-b2e8100c59f7
+		summarizeBy: none
+		sourceColumn: eligible_complete_follow_up
+
+	column incomplete_follow_up
+		dataType: int64
+		lineageTag: c870664b-50db-40d6-8df0-ab5f0abad249
+		summarizeBy: none
+		sourceColumn: incomplete_follow_up
+
+	column repeat_customers
+		dataType: int64
+		lineageTag: d3acbb33-2b23-4c35-8c69-a4c2522b81ee
+		summarizeBy: none
+		sourceColumn: repeat_customers
+
+	column repeat_share
+		dataType: double
+		lineageTag: 19e11a94-9eb9-4773-87da-f15871c58d90
+		summarizeBy: none
+		sourceColumn: repeat_share
+
+	partition cohort_repeat_60d = m
+		mode: import
+		source =
+				ImportCsv("cohort_repeat_60d.csv", {
+				    {"cohort_month", type date}, {"first_observed_customers", Int64.Type},
+				    {"eligible_complete_follow_up", Int64.Type}, {"incomplete_follow_up", Int64.Type},
+				    {"repeat_customers", Int64.Type}, {"repeat_share", type number}
+				})

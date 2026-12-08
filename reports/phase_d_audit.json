@@ -1,0 +1,292 @@
+{
+  "source_coverage": {
+    "first": "2009-12-01 07:45:00",
+    "last": "2011-12-09 12:50:00"
+  },
+  "monthly": [
+    {
+      "split": "train",
+      "scoring_at": "2010-04-01 00:00:00",
+      "lookback_start_inclusive": "2010-01-01 00:00:00",
+      "outcome_end_exclusive": "2010-05-31 00:00:00",
+      "snapshot_rows": 1783,
+      "distinct_customers": 1783,
+      "eligible_population": 1783,
+      "gap_unavailable": 833,
+      "zero_products": 0,
+      "other_missing": 0,
+      "repeat_count": 903,
+      "repeat_rate": "0.5064498037016264722378014582"
+    },
+    {
+      "split": "train",
+      "scoring_at": "2010-05-01 00:00:00",
+      "lookback_start_inclusive": "2010-01-31 00:00:00",
+      "outcome_end_exclusive": "2010-06-30 00:00:00",
+      "snapshot_rows": 1954,
+      "distinct_customers": 1954,
+      "eligible_population": 1954,
+      "gap_unavailable": 815,
+      "zero_products": 0,
+      "other_missing": 0,
+      "repeat_count": 957,
+      "repeat_rate": "0.4897645854657113613101330604"
+    },
+    {
+      "split": "train",
+      "scoring_at": "2010-06-01 00:00:00",
+      "lookback_start_inclusive": "2010-03-03 00:00:00",
+      "outcome_end_exclusive": "2010-07-31 00:00:00",
+      "snapshot_rows": 2017,
+      "distinct_customers": 2017,
+      "eligible_population": 2017,
+      "gap_unavailable": 698,
+      "zero_products": 0,
+      "other_missing": 0,
+      "repeat_count": 950,
+      "repeat_rate": "0.4709965294992563212692117005"
+    },
+    {
+      "split": "train",
+      "scoring_at": "2010-07-01 00:00:00",
+      "lookback_start_inclusive": "2010-04-02 00:00:00",
+      "outcome_end_exclusive": "2010-08-30 00:00:00",
+      "snapshot_rows": 2016,
+      "distinct_customers": 2016,
+      "eligible_population": 2016,
+      "gap_unavailable": 615,
+      "zero_products": 0,
+      "other_missing": 0,
+      "repeat_count": 925,
+      "repeat_rate": "0.4588293650793650793650793651"
+    },
+    {
+      "split": "train",
+      "scoring_at": "2010-08-01 00:00:00",
+      "lookback_start_inclusive": "2010-05-03 00:00:00",
+      "outcome_end_exclusive": "2010-09-30 00:00:00",
+      "snapshot_rows": 1996,
+      "distinct_customers": 1996,
+      "eligible_population": 1996,
+      "gap_unavailable": 520,
+      "zero_products": 0,
+      "other_missing": 0,
+      "repeat_count": 996,
+      "repeat_rate": "0.4989979959919839679358717435"
+    },
+    {
+      "split": "train",
+      "scoring_at": "2010-09-01 00:00:00",
+      "lookback_start_inclusive": "2010-06-03 00:00:00",
+      "outcome_end_exclusive": "2010-10-31 00:00:00",
+      "snapshot_rows": 1928,
+      "distinct_customers": 1928,
+      "eligible_population": 1928,
+      "gap_unavailable": 439,
+      "zero_products": 0,
+      "other_missing": 0,
+      "repeat_count": 1086,
+      "repeat_rate": "0.5632780082987551867219917012"
+    },
+    {
+      "split": "train",
+      "scoring_at": "2010-10-01 00:00:00",
+      "lookback_start_inclusive": "2010-07-03 00:00:00",
+      "outcome_end_exclusive": "2010-11-30 00:00:00",
+      "snapshot_rows": 2026,
+      "distinct_customers": 2026,
+      "eligible_population": 2026,
+      "gap_unavailable": 435,
+      "zero_products": 0,
+      "other_missing": 0,
+      "repeat_count": 1175,
+      "repeat_rate": "0.5799605133267522211253701876"
+    },
+    {
+      "split": "train",
+      "scoring_at": "2010-11-01 00:00:00",
+      "lookback_start_inclusive": "2010-08-03 00:00:00",
+      "outcome_end_exclusive": "2010-12-31 00:00:00",
+      "snapshot_rows": 2486,
+      "distinct_customers": 2486,
+      "eligible_population": 2486,
+      "gap_unavailable": 583,
+      "zero_products": 0,
+      "other_missing": 0,
+      "repeat_count": 1202,
+      "repeat_rate": "0.4835076427996781979082864039"
+    },
+    {
+      "split": "train",
+      "scoring_at": "2010-12-01 00:00:00",
+      "lookback_start_inclusive": "2010-09-02 00:00:00",
+      "outcome_end_exclusive": "2011-01-30 00:00:00",
+      "snapshot_rows": 2866,
+      "distinct_customers": 2866,
+      "eligible_population": 2866,
+      "gap_unavailable": 654,
+      "zero_products": 0,
+      "other_missing": 0,
+      "repeat_count": 980,
+      "repeat_rate": "0.3419399860432658757850662945"
+    },
+    {
+      "split": "train",
+      "scoring_at": "2011-01-01 00:00:00",
+      "lookback_start_inclusive": "2010-10-03 00:00:00",
+      "outcome_end_exclusive": "2011-03-02 00:00:00",
+      "snapshot_rows": 2645,
+      "distinct_customers": 2645,
+      "eligible_population": 2645,
+      "gap_unavailable": 528,
+      "zero_products": 0,
+      "other_missing": 0,
+      "repeat_count": 873,
+      "repeat_rate": "0.3300567107750472589792060491"
+    },
+    {
+      "split": "train",
+      "scoring_at": "2011-02-01 00:00:00",
+      "lookback_start_inclusive": "2010-11-03 00:00:00",
+      "outcome_end_exclusive": "2011-04-02 00:00:00",
+      "snapshot_rows": 2181,
+      "distinct_customers": 2181,
+      "eligible_population": 2181,
+      "gap_unavailable": 335,
+      "zero_products": 0,
+      "other_missing": 0,
+      "repeat_count": 841,
+      "repeat_rate": "0.3856029344337459880788629069"
+    },
+    {
+      "split": "train",
+      "scoring_at": "2011-03-01 00:00:00",
+      "lookback_start_inclusive": "2010-12-01 00:00:00",
+      "outcome_end_exclusive": "2011-04-30 00:00:00",
+      "snapshot_rows": 1680,
+      "distinct_customers": 1680,
+      "eligible_population": 1680,
+      "gap_unavailable": 234,
+      "zero_products": 0,
+      "other_missing": 0,
+      "repeat_count": 773,
+      "repeat_rate": "0.4601190476190476190476190476"
+    },
+    {
+      "split": "validation",
+      "scoring_at": "2011-05-01 00:00:00",
+      "lookback_start_inclusive": "2011-01-31 00:00:00",
+      "outcome_end_exclusive": "2011-06-30 00:00:00",
+      "snapshot_rows": 1889,
+      "distinct_customers": 1889,
+      "eligible_population": 1889,
+      "gap_unavailable": 326,
+      "zero_products": 0,
+      "other_missing": 0,
+      "repeat_count": 954,
+      "repeat_rate": "0.5050291159343568025410269984"
+    },
+    {
+      "split": "validation",
+      "scoring_at": "2011-06-01 00:00:00",
+      "lookback_start_inclusive": "2011-03-03 00:00:00",
+      "outcome_end_exclusive": "2011-07-31 00:00:00",
+      "snapshot_rows": 1957,
+      "distinct_customers": 1957,
+      "eligible_population": 1957,
+      "gap_unavailable": 281,
+      "zero_products": 0,
+      "other_missing": 0,
+      "repeat_count": 946,
+      "repeat_rate": "0.4833929483903934593765968319"
+    },
+    {
+      "split": "test",
+      "scoring_at": "2011-08-01 00:00:00",
+      "lookback_start_inclusive": "2011-05-03 00:00:00",
+      "outcome_end_exclusive": "2011-09-30 00:00:00",
+      "snapshot_rows": 2019,
+      "distinct_customers": 2019,
+      "eligible_population": 2019,
+      "gap_unavailable": 222,
+      "zero_products": 0,
+      "other_missing": 0,
+      "repeat_count": 1036,
+      "repeat_rate": "0.5131253095591877166914314017"
+    },
+    {
+      "split": "test",
+      "scoring_at": "2011-09-01 00:00:00",
+      "lookback_start_inclusive": "2011-06-03 00:00:00",
+      "outcome_end_exclusive": "2011-10-31 00:00:00",
+      "snapshot_rows": 1919,
+      "distinct_customers": 1919,
+      "eligible_population": 1919,
+      "gap_unavailable": 220,
+      "zero_products": 0,
+      "other_missing": 0,
+      "repeat_count": 1071,
+      "repeat_rate": "0.5581031787389265242313705055"
+    },
+    {
+      "split": "test",
+      "scoring_at": "2011-10-01 00:00:00",
+      "lookback_start_inclusive": "2011-07-03 00:00:00",
+      "outcome_end_exclusive": "2011-11-30 00:00:00",
+      "snapshot_rows": 2145,
+      "distinct_customers": 2145,
+      "eligible_population": 2145,
+      "gap_unavailable": 288,
+      "zero_products": 0,
+      "other_missing": 0,
+      "repeat_count": 1270,
+      "repeat_rate": "0.5920745920745920745920745921"
+    }
+  ],
+  "splits": [
+    {
+      "split": "train",
+      "snapshot_rows": 25578,
+      "distinct_customers": 4407,
+      "repeat_count": 11661,
+      "repeat_rate": "0.4558996012197982641332395027",
+      "gap_unavailable": 6689,
+      "zero_products": 0
+    },
+    {
+      "split": "validation",
+      "snapshot_rows": 3846,
+      "distinct_customers": 2256,
+      "repeat_count": 1900,
+      "repeat_rate": "0.4940197607904316172646905876",
+      "gap_unavailable": 607,
+      "zero_products": 0
+    },
+    {
+      "split": "test",
+      "snapshot_rows": 6083,
+      "distinct_customers": 2739,
+      "repeat_count": 3377,
+      "repeat_rate": "0.5551537070524412296564195298",
+      "gap_unavailable": 730,
+      "zero_products": 0
+    }
+  ],
+  "customer_overlap": [
+    {
+      "first_split": "test",
+      "second_split": "train",
+      "customers": 1968
+    },
+    {
+      "first_split": "test",
+      "second_split": "validation",
+      "customers": 1680
+    },
+    {
+      "first_split": "train",
+      "second_split": "validation",
+      "customers": 1855
+    }
+  ]
+}

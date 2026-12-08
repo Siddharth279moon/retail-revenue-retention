@@ -1,0 +1,94 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
+  "name": "e89bbea9773d36b06924",
+  "position": {
+    "x": 50,
+    "y": 535,
+    "z": 16,
+    "height": 325,
+    "width": 890,
+    "tabOrder": 16
+  },
+  "visual": {
+    "visualType": "lineChart",
+    "drillFilterOtherVisuals": true,
+    "query": {
+      "queryState": {
+        "Category": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "evaluation_review"
+                    }
+                  },
+                  "Property": "scoring_month"
+                }
+              },
+              "queryRef": "evaluation_review.scoring_month",
+              "nativeQueryRef": "scoring_month",
+              "active": true
+            }
+          ]
+        },
+        "Y": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "dim_month"
+                    }
+                  },
+                  "Property": "Monthly Review Precision"
+                }
+              },
+              "queryRef": "dim_month.Monthly Review Precision",
+              "nativeQueryRef": "Monthly Review Precision"
+            }
+          ]
+        },
+        "Series": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "evaluation_review"
+                    }
+                  },
+                  "Property": "method"
+                }
+              },
+              "queryRef": "evaluation_review.method",
+              "nativeQueryRef": "method",
+              "active": true
+            }
+          ]
+        }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Column": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "evaluation_review"
+                  }
+                },
+                "Property": "scoring_month"
+              }
+            },
+            "direction": "Ascending"
+          }
+        ],
+        "isDefaultSort": true
+      }
+    }
+  }
+}

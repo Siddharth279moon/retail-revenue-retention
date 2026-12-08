@@ -1,0 +1,38 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
+  "name": "852199fd58eff8259fda",
+  "position": {
+    "x": 310,
+    "y": 325,
+    "z": 9,
+    "height": 145,
+    "width": 245,
+    "tabOrder": 9
+  },
+  "visual": {
+    "visualType": "cardVisual",
+    "drillFilterOtherVisuals": true,
+    "query": {
+      "queryState": {
+        "Data": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "dim_month"
+                    }
+                  },
+                  "Property": "Recency Pooled Precision"
+                }
+              },
+              "queryRef": "dim_month.Recency Pooled Precision",
+              "nativeQueryRef": "Recency Pooled Precision"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

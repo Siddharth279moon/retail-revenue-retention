@@ -1,0 +1,28 @@
+{
+  "kind": "initial_historical_test_evaluation",
+  "completed_at_utc": "2026-12-07T13:24:14.883218+00:00",
+  "reproduction_of_manifest_sha256": null,
+  "evaluation_config_path": "config/phase_e2_evaluation_v1.json",
+  "evaluation_config_sha256": "77730146133d8d25ddd2ec75d4136e6883f63a3729345a048547b1f3c463794d",
+  "selected_artifact_sha256": "435f7ffb414c71718133c07599b80a326a7c578594b0a0e140ea5de691dbc356",
+  "recency_logistic_artifact_sha256": "61a9b30030503a9b1b4b86eed31daa77f753bcecfb0f6599c607b955aa309b21",
+  "phase_d_export_sha256": "123051237778e7e09bccf20014bc89b838bc6c04e5206a15802161e00ea52e35",
+  "phase_e1_fit_split": "train",
+  "phase_e1_fit_rows": 25578,
+  "code_sha256": {
+    "metrics_code": "ca5bfc41f17e622a0b1949b750232a10c509b2cf178b84c1c2ce1b7f03ef5b2a",
+    "e1_runner_code": "3208456acdbfa0f0c140a6d009c07f5fa6dd71c3eda4c0a51e3fc777a0ea825d",
+    "e2_runner_code": "edffefd13ce27f97c282261dbd6bd6685a5c74869d37f6d430f1988568013331"
+  },
+  "test_rows": 6083,
+  "outputs_sha256": {
+    "reports/phase_e2_monthly.csv": "4df5fb241f4101dd0094495f96082f1cf5d6715ea98569a2c5afcbfe763b9899",
+    "reports/phase_e2_aggregate.csv": "1ca0602eb5ddd6cf46208e426953d7649af4529c4407ce8bd89b9dc969b38512",
+    "reports/phase_e2_comparison.csv": "d6c5d41d9bab1c3b4fd18d2bf68f897b96af3ef580516fb9771d4552bb49036e",
+    "reports/phase_e2_calibration.csv": "394b12ce43bd7b67314d971f212e7eb6ea7646152d2c7c4c44de2aea5e3ec31d",
+    "reports/phase_e2_results.json": "727f3033a55337de74b725038f789c8be82343a9f5867b72ec0f5db4c42cbe02",
+    "reports/figures/phase_e2_calibration.png": "d0e52abcef32c0e61bbcaea54fe0728a8f6958a6e94b5f7a3e258ee710c56615",
+    "reports/figures/phase_e2_review_precision.png": "83b99fb71c4041647182849c3c72cde98ef9e9c5cb0dcaf0b9e7b376100c237b",
+    "data/processed/phase_e2/test_predictions.csv": "f4c483e35fa86a3ae2e1dc7c8183c2f7e63d6400bc9b87a2280c0ddee61db977"
+  }
+}

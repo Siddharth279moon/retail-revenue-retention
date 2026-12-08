@@ -1,0 +1,185 @@
+{
+  "passed": 34,
+  "failed": 0,
+  "checks": [
+    {
+      "name": "sales and coverage 2009-12-01",
+      "passed": true,
+      "detail": "gross minus positive credit equals net; identified plus unidentified equals gross"
+    },
+    {
+      "name": "sales and coverage 2010-01-01",
+      "passed": true,
+      "detail": "gross minus positive credit equals net; identified plus unidentified equals gross"
+    },
+    {
+      "name": "sales and coverage 2010-02-01",
+      "passed": true,
+      "detail": "gross minus positive credit equals net; identified plus unidentified equals gross"
+    },
+    {
+      "name": "sales and coverage 2010-03-01",
+      "passed": true,
+      "detail": "gross minus positive credit equals net; identified plus unidentified equals gross"
+    },
+    {
+      "name": "sales and coverage 2010-04-01",
+      "passed": true,
+      "detail": "gross minus positive credit equals net; identified plus unidentified equals gross"
+    },
+    {
+      "name": "sales and coverage 2010-05-01",
+      "passed": true,
+      "detail": "gross minus positive credit equals net; identified plus unidentified equals gross"
+    },
+    {
+      "name": "sales and coverage 2010-06-01",
+      "passed": true,
+      "detail": "gross minus positive credit equals net; identified plus unidentified equals gross"
+    },
+    {
+      "name": "sales and coverage 2010-07-01",
+      "passed": true,
+      "detail": "gross minus positive credit equals net; identified plus unidentified equals gross"
+    },
+    {
+      "name": "sales and coverage 2010-08-01",
+      "passed": true,
+      "detail": "gross minus positive credit equals net; identified plus unidentified equals gross"
+    },
+    {
+      "name": "sales and coverage 2010-09-01",
+      "passed": true,
+      "detail": "gross minus positive credit equals net; identified plus unidentified equals gross"
+    },
+    {
+      "name": "sales and coverage 2010-10-01",
+      "passed": true,
+      "detail": "gross minus positive credit equals net; identified plus unidentified equals gross"
+    },
+    {
+      "name": "sales and coverage 2010-11-01",
+      "passed": true,
+      "detail": "gross minus positive credit equals net; identified plus unidentified equals gross"
+    },
+    {
+      "name": "sales and coverage 2010-12-01",
+      "passed": true,
+      "detail": "gross minus positive credit equals net; identified plus unidentified equals gross"
+    },
+    {
+      "name": "sales and coverage 2011-01-01",
+      "passed": true,
+      "detail": "gross minus positive credit equals net; identified plus unidentified equals gross"
+    },
+    {
+      "name": "sales and coverage 2011-02-01",
+      "passed": true,
+      "detail": "gross minus positive credit equals net; identified plus unidentified equals gross"
+    },
+    {
+      "name": "sales and coverage 2011-03-01",
+      "passed": true,
+      "detail": "gross minus positive credit equals net; identified plus unidentified equals gross"
+    },
+    {
+      "name": "sales and coverage 2011-04-01",
+      "passed": true,
+      "detail": "gross minus positive credit equals net; identified plus unidentified equals gross"
+    },
+    {
+      "name": "sales and coverage 2011-05-01",
+      "passed": true,
+      "detail": "gross minus positive credit equals net; identified plus unidentified equals gross"
+    },
+    {
+      "name": "sales and coverage 2011-06-01",
+      "passed": true,
+      "detail": "gross minus positive credit equals net; identified plus unidentified equals gross"
+    },
+    {
+      "name": "sales and coverage 2011-07-01",
+      "passed": true,
+      "detail": "gross minus positive credit equals net; identified plus unidentified equals gross"
+    },
+    {
+      "name": "sales and coverage 2011-08-01",
+      "passed": true,
+      "detail": "gross minus positive credit equals net; identified plus unidentified equals gross"
+    },
+    {
+      "name": "sales and coverage 2011-09-01",
+      "passed": true,
+      "detail": "gross minus positive credit equals net; identified plus unidentified equals gross"
+    },
+    {
+      "name": "sales and coverage 2011-10-01",
+      "passed": true,
+      "detail": "gross minus positive credit equals net; identified plus unidentified equals gross"
+    },
+    {
+      "name": "sales and coverage 2011-11-01",
+      "passed": true,
+      "detail": "gross minus positive credit equals net; identified plus unidentified equals gross"
+    },
+    {
+      "name": "sales and coverage 2011-12-01",
+      "passed": true,
+      "detail": "gross minus positive credit equals net; identified plus unidentified equals gross"
+    },
+    {
+      "name": "partial and complete December coverage",
+      "passed": true,
+      "detail": "2011-12 excluded by default; canonical 2010-12 retained"
+    },
+    {
+      "name": "unobserved cohort cells blank",
+      "passed": true,
+      "detail": "future and partial activity cells have no zero-filled outcome"
+    },
+    {
+      "name": "cohort denominators",
+      "passed": true,
+      "detail": "active count never exceeds original cohort size"
+    },
+    {
+      "name": "review accounts exclude future labels",
+      "passed": true,
+      "detail": "6,083 unique customer-month rows; no future outcome column"
+    },
+    {
+      "name": "review ranks and budgets 2011-08-01",
+      "passed": true,
+      "detail": "frozen score, ID tie rule, and floor budgets"
+    },
+    {
+      "name": "review ranks and budgets 2011-09-01",
+      "passed": true,
+      "detail": "frozen score, ID tie rule, and floor budgets"
+    },
+    {
+      "name": "review ranks and budgets 2011-10-01",
+      "passed": true,
+      "detail": "frozen score, ID tie rule, and floor budgets"
+    },
+    {
+      "name": "equal-month and pooled 10% precision",
+      "passed": true,
+      "detail": "computed from unrounded month rows; pooled uses 606 review slots"
+    },
+    {
+      "name": "probability benchmark population",
+      "passed": true,
+      "detail": "same historical-test rows; recency rule has no invented probability"
+    }
+  ],
+  "headline": {
+    "selected_equal_month_10pct": 0.768665845309831,
+    "recency_equal_month_10pct": 0.5758282684212316,
+    "difference": 0.19283757688859937,
+    "selected_pooled_10pct": 0.768976897689769,
+    "recency_pooled_10pct": 0.5759075907590759
+  },
+  "export_manifest": "data\\processed\\dashboard\\export_manifest.json",
+  "export_manifest_sha256": "cd09cb48f61b190db8835ed13f1aa38ccaf12280d77268ea614e4a7d916a7d33"
+}

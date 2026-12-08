@@ -1,0 +1,47 @@
+table evaluation_interval
+	lineageTag: 5601e812-63bb-48f6-bc5c-8df0c347ef6a
+
+	column scope
+		dataType: string
+		lineageTag: cd6c577b-7255-485b-b619-c05d3fb38cfa
+		summarizeBy: none
+		sourceColumn: scope
+
+	column capacity_label
+		dataType: string
+		lineageTag: 15237afd-b65d-4ac7-b5b3-f78af7383446
+		summarizeBy: none
+		sourceColumn: capacity_label
+
+	column selected_minus_recency
+		dataType: double
+		lineageTag: 26afcb15-4d3c-4331-80bd-6e26fad954a7
+		summarizeBy: none
+		sourceColumn: selected_minus_recency
+
+	column bootstrap_lower
+		dataType: double
+		lineageTag: 557255da-6d30-47b4-a1ff-4fc80b8361aa
+		summarizeBy: none
+		sourceColumn: bootstrap_lower
+
+	column bootstrap_upper
+		dataType: double
+		lineageTag: c034f553-f72a-42fa-9696-bd6c5ef057a7
+		summarizeBy: none
+		sourceColumn: bootstrap_upper
+
+	column replicates
+		dataType: int64
+		lineageTag: 81cccb65-a6be-40bc-a52b-ba85d93b3e35
+		summarizeBy: none
+		sourceColumn: replicates
+
+	partition evaluation_interval = m
+		mode: import
+		source =
+				ImportCsv("evaluation_interval.csv", {
+				    {"scope", type text}, {"capacity_label", type text},
+				    {"selected_minus_recency", type number}, {"bootstrap_lower", type number},
+				    {"bootstrap_upper", type number}, {"replicates", Int64.Type}
+				})

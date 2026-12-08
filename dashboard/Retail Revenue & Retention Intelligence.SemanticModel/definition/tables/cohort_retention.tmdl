@@ -1,0 +1,64 @@
+table cohort_retention
+	lineageTag: 12ed1141-97e1-4e20-9967-68424e77f179
+
+	column cohort_month
+		dataType: dateTime
+		formatString: Long Date
+		lineageTag: 9a7b1951-4584-4c8e-9598-9f0c4dac1224
+		summarizeBy: none
+		sourceColumn: cohort_month
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column month_index
+		dataType: int64
+		lineageTag: 9592cffb-e56a-40b9-a2d3-7f612f355563
+		summarizeBy: sum
+		sourceColumn: month_index
+
+		annotation SummarizationSetBy = Automatic
+
+	column activity_month
+		dataType: dateTime
+		formatString: Long Date
+		lineageTag: 77e2f607-bca7-42df-ae3f-c834157626f2
+		summarizeBy: none
+		sourceColumn: activity_month
+
+		variation Variation
+			isDefault
+			relationship: a639e062-39ae-42c3-8f06-81f8e63f1a4e
+			defaultHierarchy: LocalDateTable_574c9de1-c289-43b4-af7f-5e1c97a04845.'Date Hierarchy'
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column observation_status
+		dataType: string
+		lineageTag: dadec7b5-0486-402b-8adc-eb060df25791
+		summarizeBy: none
+		sourceColumn: observation_status
+
+	column active_customers
+		dataType: int64
+		lineageTag: cc3c9dac-8fad-45b1-85fc-7797c2655001
+		summarizeBy: sum
+		sourceColumn: active_customers
+
+		annotation SummarizationSetBy = Automatic
+
+	column retention_rate
+		dataType: double
+		lineageTag: d20c7c40-9409-42ad-86c8-4be9955246a2
+		summarizeBy: sum
+		sourceColumn: retention_rate
+
+		annotation SummarizationSetBy = Automatic
+
+	partition cohort_retention = m
+		mode: import
+		source =
+				ImportCsv("cohort_retention.csv", {
+				    {"cohort_month", type date}, {"month_index", Int64.Type},
+				    {"activity_month", type date}, {"observation_status", type text},
+				    {"active_customers", Int64.Type}, {"retention_rate", type number}
+				})

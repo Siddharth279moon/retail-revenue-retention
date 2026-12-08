@@ -1,0 +1,95 @@
+table evaluation_review
+	lineageTag: 55a6875d-fded-4dbc-8296-712fe424dbd1
+
+	column scoring_month
+		dataType: dateTime
+		formatString: Long Date
+		lineageTag: 2a66f9a6-5325-4727-a515-7292e67f75ea
+		summarizeBy: none
+		sourceColumn: scoring_month
+
+		variation Variation
+			isDefault
+			relationship: e7dad1d3-e7bf-4f95-b3df-e1bb26b2cf5d
+			defaultHierarchy: LocalDateTable_6bc4bef3-e168-43f9-b508-2b104f23fe5f.'Date Hierarchy'
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column method
+		dataType: string
+		lineageTag: b0d874e4-c26e-4378-a5bc-582808f01691
+		summarizeBy: none
+		sourceColumn: method
+
+	column capacity_label
+		dataType: string
+		lineageTag: 9eeb0839-8caf-45bf-b281-0ddefd40d679
+		summarizeBy: none
+		sourceColumn: capacity_label
+
+	column eligible_accounts
+		dataType: int64
+		lineageTag: 3fcff181-7c3b-46ab-8b0f-c6d8a407ed64
+		summarizeBy: sum
+		sourceColumn: eligible_accounts
+
+		annotation SummarizationSetBy = Automatic
+
+	column review_slots
+		dataType: int64
+		lineageTag: 876bb8f9-c305-46b9-8dfa-7c039207fb3a
+		summarizeBy: sum
+		sourceColumn: review_slots
+
+		annotation SummarizationSetBy = Automatic
+
+	column inactivity_cases
+		dataType: int64
+		lineageTag: eb7da791-5479-49ee-b89e-1ec2c70671ba
+		summarizeBy: sum
+		sourceColumn: inactivity_cases
+
+		annotation SummarizationSetBy = Automatic
+
+	column inactive_captured
+		dataType: int64
+		lineageTag: 9339ef79-4e67-4086-a81d-e164159d9653
+		summarizeBy: sum
+		sourceColumn: inactive_captured
+
+		annotation SummarizationSetBy = Automatic
+
+	column precision
+		dataType: double
+		lineageTag: 3b062ac2-6b8c-46fb-bffd-b646f5172617
+		summarizeBy: sum
+		sourceColumn: precision
+
+		annotation SummarizationSetBy = Automatic
+
+	column recall
+		dataType: double
+		lineageTag: 51f79e26-d89c-4246-91e4-6794002d7b13
+		summarizeBy: sum
+		sourceColumn: recall
+
+		annotation SummarizationSetBy = Automatic
+
+	column background_inactivity_prevalence
+		dataType: double
+		lineageTag: 3e3ef51f-ff04-42d1-98a3-686564b0d1bb
+		summarizeBy: sum
+		sourceColumn: background_inactivity_prevalence
+
+		annotation SummarizationSetBy = Automatic
+
+	partition evaluation_review = m
+		mode: import
+		source =
+				ImportCsv("evaluation_review.csv", {
+				    {"scoring_month", type date}, {"method", type text},
+				    {"capacity_label", type text}, {"eligible_accounts", Int64.Type},
+				    {"review_slots", Int64.Type}, {"inactivity_cases", Int64.Type},
+				    {"inactive_captured", Int64.Type}, {"precision", type number},
+				    {"recall", type number}, {"background_inactivity_prevalence", type number}
+				})

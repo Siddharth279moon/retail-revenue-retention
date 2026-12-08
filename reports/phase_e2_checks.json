@@ -1,0 +1,86 @@
+{
+  "passed": 16,
+  "failed": 0,
+  "checks": [
+    {
+      "name": "initial run is preserved with frozen config",
+      "passed": true,
+      "detail": "2026-12-07T13:24:14.883218+00:00"
+    },
+    {
+      "name": "a second initial run refuses to overwrite first outputs",
+      "passed": true,
+      "detail": "separate --reproduce destination is required"
+    },
+    {
+      "name": "all initial output fingerprints match run manifest",
+      "passed": true,
+      "detail": "8 output artifacts"
+    },
+    {
+      "name": "frozen model and export artifacts remain unchanged",
+      "passed": true,
+      "detail": "E1 training-fitted pipelines and Phase D export"
+    },
+    {
+      "name": "E2 runner has no estimator or preprocessing fitting call",
+      "passed": true,
+      "detail": "[]"
+    },
+    {
+      "name": "saved probability class 1 means repeat purchase",
+      "passed": true,
+      "detail": "inactivity probability = 1 \u2212 class-1 probability"
+    },
+    {
+      "name": "only the four predeclared comparisons were evaluated",
+      "passed": true,
+      "detail": "no boosting or replacement candidate"
+    },
+    {
+      "name": "identical frozen test population and labels for each method",
+      "passed": true,
+      "detail": "6,083 unique customer-month keys"
+    },
+    {
+      "name": "all probability directions and ranges are valid",
+      "passed": true,
+      "detail": "ranking rule has no invented probability"
+    },
+    {
+      "name": "recency scores and constant training probability are frozen",
+      "passed": true,
+      "detail": "descending historical recency and E1 training rate"
+    },
+    {
+      "name": "constant baseline has no review ranking claim",
+      "passed": true,
+      "detail": "probability-quality reference only"
+    },
+    {
+      "name": "per-month and probability metric arithmetic matches stored predictions",
+      "passed": true,
+      "detail": "top-10/top-20/top-100/top-500, prevalence, recall, Brier, log loss"
+    },
+    {
+      "name": "calibration bins use the frozen equal-count procedure",
+      "passed": true,
+      "detail": "10 bins for fitted probabilities; one for constant"
+    },
+    {
+      "name": "monthly comparison and equal-month primary arithmetic reconcile",
+      "passed": true,
+      "detail": "three equally weighted scoring months"
+    },
+    {
+      "name": "paired customer-cluster interval uses fixed E1 replicate count",
+      "passed": true,
+      "detail": "all sampled customer-month rows remain clustered in reused E1 implementation"
+    },
+    {
+      "name": "no production or new fitted model artifact was created",
+      "passed": true,
+      "detail": "only ignored row-level test predictions"
+    }
+  ]
+}

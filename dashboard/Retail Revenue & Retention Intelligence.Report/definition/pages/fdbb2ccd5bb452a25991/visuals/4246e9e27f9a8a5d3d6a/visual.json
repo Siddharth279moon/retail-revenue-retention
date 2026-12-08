@@ -1,0 +1,38 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
+  "name": "4246e9e27f9a8a5d3d6a",
+  "position": {
+    "x": 1210,
+    "y": 800,
+    "z": 13,
+    "height": 140,
+    "width": 350,
+    "tabOrder": 13
+  },
+  "visual": {
+    "visualType": "cardVisual",
+    "drillFilterOtherVisuals": true,
+    "query": {
+      "queryState": {
+        "Data": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "dim_month"
+                    }
+                  },
+                  "Property": "Identified Sales Coverage"
+                }
+              },
+              "queryRef": "dim_month.Identified Sales Coverage",
+              "nativeQueryRef": "Identified Sales Coverage"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

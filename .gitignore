@@ -1,0 +1,50 @@
+# Local secrets and configuration
+.env
+.env.*
+!.env.example
+
+# Python environments and caches
+.venv/
+.local/
+venv/
+env/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.ipynb_checkpoints/
+
+# Local source data and reproducible extracts
+data/raw/**
+data/processed/**
+
+# Reproducible model binaries and database exports
+*.joblib
+*.pkl
+*.pickle
+*.dump
+*.backup
+
+# Power BI local workspace and cache files
+**/.pbi/
+*.pbix
+*.pbix.autosave
+*.pbix.tmp
+
+# Reproducible historical-test reruns; retain the first result and small reports
+reports/phase_e2_reproductions/
+
+# Temporary output and logs
+tmp/
+temp/
+*.log
+
+# Editors and operating systems
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+Desktop.ini

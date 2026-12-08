@@ -1,0 +1,33 @@
+# Proposed account-outreach experiment
+
+**Proposal only.** No outreach or random assignment occurred in this project. The UCI transactions contain neither contact permission nor campaign outcomes. The historical model ranks observed purchase inactivity; it does not estimate whether contact will change purchasing.
+
+## Decision and population
+
+Test whether a specified account contact increases the chance of an eligible repeat purchase within 60 days, compared with business as usual. At each first-of-month scoring cutoff, consider identified customers with an eligible merchandise purchase invoice in the prior 90 days. Rank them by the frozen inactivity score, descending, with customer ID ascending for ties. The initial review capacity is `max(1, floor(10% × eligible accounts))` per month. A human team must confirm that each selected account has valid contact permission and is appropriate to contact before enrollment. This prospective permission screen was unavailable in the historical data; it may reduce the population substantially.
+
+Enroll each eligible, contactable customer **once**, at their first qualifying selected month. Randomize the customer 1:1 to outreach or business as usual, with assignment recorded before the contact window. Use a reproducible randomization seed and blocks within enrollment month; keep the assignment fixed for the full experiment. A customer who reappears in a later monthly list keeps the original assignment and is not counted as a new participant or rerandomized. The primary analysis uses the first enrollment only. The control group receives ordinary service but no experiment-specific contact during follow-up.
+
+The proposed treatment is one account-manager email within five business days of assignment, using the same approved template and one optional follow-up email seven days later if no response. The message asks about replenishment or service needs; it offers no discount. Log delivery, timing, and any deviations. This is a treatment specification for a future protocol, not evidence that the retailer has usable email addresses or consent.
+
+## Outcomes and analysis
+
+The primary outcome is at least one **distinct eligible merchandise purchase invoice** in `[assignment timestamp, assignment timestamp + 60 days)`, using the same purchase classification as the model. A credit-only or unresolved adjustment is not a purchase. A secondary descriptive outcome may be gross eligible purchase value during that window, but it is not cash collected or profit. Guardrails are contact cost and staff time per assigned account, opt-out and complaint rates, failed delivery, and posted merchandise credits. Predefine how failed delivery is recorded; it remains in the assigned outreach arm.
+
+Analyze by **intention to treat**: compare all randomized customers in their assigned arms, regardless of delivery or response. Estimate the absolute difference in 60-day repeat shares with a two-sided 95% confidence interval and a two-sided 0.05 test. A month-stratified risk difference can be a prespecified sensitivity analysis; report the unadjusted risk difference as primary. One row per randomized customer avoids treating repeated monthly appearances as independent observations. Report enrollment counts, exclusions, balance by month, delivery, missing identifiers, and guardrails. Do not interpret a historical ranking advantage as treatment effectiveness.
+
+Complete follow-up is required through 60 elapsed days after **the last randomized account** before the primary analysis. Confirm transaction ingestion and identifier continuity through that date. Accounts with no observed purchase remain in the intention-to-treat denominator; distinguish a genuinely complete no-purchase observation from missing or delayed transaction data. If outcome capture is incomplete, report the extent and perform a prespecified sensitivity analysis rather than silently treating missing data as no purchase.
+
+## Illustrative sample size and feasibility
+
+For planning, assume a **future control repeat-purchase rate of 23%** among selected, contactable accounts. This is an assumption, informed only by the historical selected top-10% review slots: 140 of 606 slot observations purchased within 60 days (23.10%). Those 606 rows contain repeated customers and are not an experimental control group. Assume the smallest useful improvement is **5 absolute percentage points**, from 23% to 28%; this threshold is a planning choice, not an observed effect. With equal allocation, two-sided α = 0.05, and 80% power, the standard normal approximation for two proportions gives
+
+`n per arm = [z(.975) × √(2 p̄(1−p̄)) + z(.80) × √(p0(1−p0)+p1(1−p1))]² / (p1−p0)²`, with `z(.975)=1.959964`, `z(.80)=0.841621`, `p0=0.23`, `p1=0.28`, and `p̄=0.255`.
+
+The calculation is **1,191.69, rounded up to 1,192 customers per arm**, or **2,384 unique customers total**. It is an approximation for independent, fully observed outcomes and does not include any extra allowance for incomplete follow-up or permission exclusions. Recalculate before launch with a defensible control-rate estimate and finalized treatment economics.
+
+The historical eligible snapshot populations were **2,019, 1,919, and 2,145** in August, September, and October 2011. The evaluated 10% lists contained **201, 191, and 214 review slots**: 606 slot observations but only **427 distinct customers**. The evaluated 20% lists contained 1,215 slots and 789 distinct customers, but changing to that capacity changes the target population. Neither observed three-month contact-capacity pool reaches 2,384 unique participants, even before contact permission and follow-up exclusions. Future monthly slots cannot be added as if each were a new independent customer. A small operational pilot could test delivery, permissions, logging, and outcome capture; it would **not** be a definitive test of a five-point purchasing effect. A longer recruitment period, more eligible markets, or a larger minimum effect would require a new, prespecified feasibility and power assessment.
+
+## Stopping rule
+
+Register the protocol, analysis code, target sample size, exclusion rules, and guardrail thresholds before randomization. Enroll until 2,384 unique customers have been randomized, then wait for complete 60-day follow-up and run the one primary analysis. Do not inspect comparative purchase outcomes to stop early for apparent benefit. A safety or operational stop may be triggered by a prespecified opt-out, complaint, or contact-cost threshold; document any such stop and treat the efficacy analysis as inconclusive unless a valid interim design was specified in advance.

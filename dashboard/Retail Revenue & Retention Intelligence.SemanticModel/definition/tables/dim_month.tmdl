@@ -1,0 +1,288 @@
+table dim_month
+	lineageTag: 71697595-30e8-408f-8da2-cbbcee92e97e
+
+	measure 'Gross Merchandise Sales' = CALCULATE(SUM(monthly_sales[gross_sales]), KEEPFILTERS(dim_month[complete_month] = TRUE()))
+		formatString: £#,0.00
+		lineageTag: 458ae911-3f21-4453-ba43-9efc9c206cfd
+
+	measure 'Posted Credit Magnitude' = CALCULATE(SUM(monthly_sales[credit_magnitude]), KEEPFILTERS(dim_month[complete_month] = TRUE()))
+		formatString: £#,0.00
+		lineageTag: dd744e86-d28b-409f-ad0c-07d26e2ca0b8
+
+	measure 'Net Merchandise Sales' = CALCULATE(SUM(monthly_sales[net_sales]), KEEPFILTERS(dim_month[complete_month] = TRUE()))
+		formatString: £#,0.00
+		lineageTag: 9a8c5539-77c1-4d39-b37f-27d10458519f
+
+	measure 'Purchase Invoice Count' = CALCULATE(SUM(monthly_sales[purchase_invoices]), KEEPFILTERS(dim_month[complete_month] = TRUE()))
+		formatString: #,0
+		lineageTag: feedd3bb-8cf4-46c1-a59b-659ab3882e06
+
+	measure 'Average Purchase Invoice Value' = DIVIDE([Gross Merchandise Sales], [Purchase Invoice Count])
+		formatString: £#,0.00
+		lineageTag: 189b1421-ccb1-41d6-9d42-e17623954888
+
+	measure 'Identified Gross Sales' =
+			CALCULATE(
+			    SUM(sales_coverage[gross_sales]),
+			    KEEPFILTERS(dim_month[complete_month] = TRUE()),
+			    sales_coverage[id_status] = "Identified"
+			)
+		formatString: £#,0.00
+		lineageTag: 1e431d6c-599c-4881-a14b-ae4105521976
+
+	measure 'Unidentified Gross Sales' =
+			CALCULATE(
+			    SUM(sales_coverage[gross_sales]),
+			    KEEPFILTERS(dim_month[complete_month] = TRUE()),
+			    sales_coverage[id_status] = "Unidentified"
+			)
+		formatString: £#,0.00
+		lineageTag: be8e234f-3135-4a7f-a607-580166525d18
+
+	measure 'Identified Sales Coverage' = DIVIDE([Identified Gross Sales], [Gross Merchandise Sales])
+		formatString: 0.00%
+		lineageTag: 4c55f325-078f-4c14-a3e1-b1abcac11ab1
+
+	measure 'Monthly Top 10 Share' =
+			IF(
+			    HASONEVALUE(dim_month[month_start]),
+			    CALCULATE(MAX(customer_concentration[top_10_share]), KEEPFILTERS(dim_month[complete_month] = TRUE()))
+			)
+		formatString: 0.00%
+		lineageTag: 5fdd648f-1c96-408e-80cf-f95698379acc
+
+	measure 'Monthly Top 1 Percent Share' =
+			IF(
+			    HASONEVALUE(dim_month[month_start]),
+			    CALCULATE(MAX(customer_concentration[top_1_percent_share]), KEEPFILTERS(dim_month[complete_month] = TRUE()))
+			)
+		formatString: 0.00%
+		lineageTag: 87150b53-c043-4d37-ae89-2d6d10631312
+
+	measure 'Original Cohort Size' = SUM(cohort_sizes[cohort_size])
+		formatString: #,0
+		lineageTag: c8bbcee1-194f-41cd-875d-2cbf9931cba2
+
+	measure 'Cohort Retention' = MAX(cohort_retention[retention_rate])
+		formatString: 0.00%
+		lineageTag: a117ef3a-a38f-4054-8ee3-21db786249fe
+
+	measure 'Complete Follow-up Customers' = SUM(cohort_repeat_60d[eligible_complete_follow_up])
+		formatString: #,0
+		lineageTag: 2ef83ee9-440f-4289-8774-064102357649
+
+	measure 'First-Purchase Repeat Customers' = SUM(cohort_repeat_60d[repeat_customers])
+		formatString: #,0
+		lineageTag: cb2cdfa0-2901-474a-b20f-bdec35a84741
+
+	measure 'First-Purchase 60-Day Repeat Share' = DIVIDE([First-Purchase Repeat Customers], [Complete Follow-up Customers])
+		formatString: 0.00%
+		lineageTag: 16fd19fe-9171-4fd4-bf58-ec36dfc6836f
+
+	measure 'Review List Flag' =
+			IF(
+			    SELECTEDVALUE(review_capacity[capacity_label], "10%") = "20%",
+			    IF(SELECTEDVALUE(review_accounts[in_top_20pct], FALSE()), 1, 0),
+			    IF(SELECTEDVALUE(review_accounts[in_top_10pct], FALSE()), 1, 0)
+			)
+		formatString: #,0
+		lineageTag: 09910631-33fe-4192-b09d-e1fa9f1b14a7
+
+	measure 'Review Slots' =
+			IF(
+			    SELECTEDVALUE(review_capacity[capacity_label], "10%") = "20%",
+			    CALCULATE(COUNTROWS(review_accounts), review_accounts[in_top_20pct] = TRUE()),
+			    CALCULATE(COUNTROWS(review_accounts), review_accounts[in_top_10pct] = TRUE())
+			)
+		formatString: #,0
+		lineageTag: 87291dd9-52f9-4b66-a7e9-4b1059ea5c98
+
+	measure 'Eligible Review Accounts' = COUNTROWS(review_accounts)
+		formatString: #,0
+		lineageTag: 62a3f85b-b30f-4e1b-990b-52aa8aa3ebb5
+
+	measure 'Refresh Timestamp UTC' = SELECTEDVALUE(dashboard_refresh[exported_at_utc])
+		lineageTag: 778d1845-d554-40fc-9b15-207ba7cc8a9c
+
+	measure 'Monthly Review Precision' = MAX(evaluation_review[precision])
+		formatString: 0.00%
+		lineageTag: a451d12b-c1c2-44f6-9c51-a8b0748bd770
+
+	measure 'Monthly Review Slots' = MAX(evaluation_review[review_slots])
+		formatString: #,0
+		lineageTag: f8072e6f-d897-45a2-ae25-245a957231e5
+
+	measure 'Monthly Inactive Captured' = MAX(evaluation_review[inactive_captured])
+		formatString: #,0
+		lineageTag: ccdad327-fc74-43cd-bb8a-2e39a4079c84
+
+	measure 'Monthly Background Prevalence' = MAX(evaluation_review[background_inactivity_prevalence])
+		formatString: 0.00%
+		lineageTag: 77ac3f36-f994-45ef-a448-82d44257f739
+
+	measure 'Selected Equal-Month Precision' =
+			AVERAGEX(
+			    VALUES(evaluation_review[scoring_month]),
+			    CALCULATE(
+			        MAX(evaluation_review[precision]),
+			        evaluation_review[method] = "full_logistic_c0.1",
+			        evaluation_review[capacity_label] = "10%"
+			    )
+			)
+		formatString: 0.00%
+		lineageTag: 99bc7d17-e94a-42ca-9778-3a5d301adfd9
+
+	measure 'Recency Equal-Month Precision' =
+			AVERAGEX(
+			    VALUES(evaluation_review[scoring_month]),
+			    CALCULATE(
+			        MAX(evaluation_review[precision]),
+			        evaluation_review[method] = "recency_rule",
+			        evaluation_review[capacity_label] = "10%"
+			    )
+			)
+		formatString: 0.00%
+		lineageTag: 2b97a8fe-9c30-408c-94ee-62eea708e202
+
+	measure 'Equal-Month Difference pp' = 100 * ([Selected Equal-Month Precision] - [Recency Equal-Month Precision])
+		formatString: +0.00;-0.00;0.00
+		lineageTag: 817e0d88-dd14-496e-a9bc-ca43803ea083
+
+	measure 'Selected Inactive Captured' =
+			CALCULATE(
+			    SUM(evaluation_review[inactive_captured]),
+			    evaluation_review[method] = "full_logistic_c0.1",
+			    evaluation_review[capacity_label] = "10%"
+			)
+		formatString: #,0
+		lineageTag: ad0468fa-4eda-43b8-b565-efe5520de9f7
+
+	measure 'Recency Inactive Captured' =
+			CALCULATE(
+			    SUM(evaluation_review[inactive_captured]),
+			    evaluation_review[method] = "recency_rule",
+			    evaluation_review[capacity_label] = "10%"
+			)
+		formatString: #,0
+		lineageTag: 14827e34-91b0-4786-a6bc-5870ff585309
+
+	measure 'Selected Review Slots' =
+			CALCULATE(
+			    SUM(evaluation_review[review_slots]),
+			    evaluation_review[method] = "full_logistic_c0.1",
+			    evaluation_review[capacity_label] = "10%"
+			)
+		formatString: #,0
+		lineageTag: 9642fee3-28ee-41dc-a036-d465b7c7ab47
+
+	measure 'Recency Review Slots' =
+			CALCULATE(
+			    SUM(evaluation_review[review_slots]),
+			    evaluation_review[method] = "recency_rule",
+			    evaluation_review[capacity_label] = "10%"
+			)
+		formatString: #,0
+		lineageTag: 4c962873-b1ad-4cfe-abbc-8ed8e81d761e
+
+	measure 'Selected Pooled Precision' = DIVIDE([Selected Inactive Captured], [Selected Review Slots])
+		formatString: 0.00%
+		lineageTag: af2f0262-0829-435d-aec6-055f8f610e32
+
+	measure 'Recency Pooled Precision' = DIVIDE([Recency Inactive Captured], [Recency Review Slots])
+		formatString: 0.00%
+		lineageTag: 9d728b3c-ec61-4685-8885-5f5476d9a54e
+
+	measure 'Background Inactivity Prevalence' =
+			AVERAGEX(
+			    VALUES(evaluation_review[scoring_month]),
+			    CALCULATE(MAX(evaluation_review[background_inactivity_prevalence]))
+			)
+		formatString: 0.00%
+		lineageTag: e6eb27dd-5634-4fd0-beae-140848665554
+
+	measure 'Show Full-Test Interval' =
+			IF(
+			    COUNTROWS(VALUES(evaluation_review[scoring_month])) = 3
+			        && SELECTEDVALUE(evaluation_review[capacity_label]) = "10%"
+			        && NOT(ISFILTERED(evaluation_review[method])),
+			    1,
+			    0
+			)
+		formatString: #,0
+		lineageTag: 7caceca4-47cb-4473-b1ec-6712b132ce6a
+
+	measure 'Interval Lower pp' = IF([Show Full-Test Interval] = 1, 100 * MAX(evaluation_interval[bootstrap_lower]))
+		formatString: +0.00;-0.00;0.00
+		lineageTag: 440ddf0a-e320-4dbd-8041-0bd0b13bfa5c
+
+	measure 'Interval Upper pp' = IF([Show Full-Test Interval] = 1, 100 * MAX(evaluation_interval[bootstrap_upper]))
+		formatString: +0.00;-0.00;0.00
+		lineageTag: e0bc04d8-20ff-48c4-a813-c7387ae55bd4
+
+	measure 'Selected Brier Score' =
+			IF(
+			    [Show Full-Test Interval] = 1,
+			    CALCULATE(
+			        MAX(evaluation_probability[brier_repeat]),
+			        evaluation_probability[method] = "full_logistic_c0.1"
+			    )
+			)
+		formatString: 0.0000
+		lineageTag: 1ebe4633-f00e-47a9-845e-e0827248b86b
+
+	measure 'Selected Log Loss' =
+			IF(
+			    [Show Full-Test Interval] = 1,
+			    CALCULATE(
+			        MAX(evaluation_probability[log_loss_repeat]),
+			        evaluation_probability[method] = "full_logistic_c0.1"
+			    )
+			)
+		formatString: 0.0000
+		lineageTag: ec35133e-d9d1-4141-bda5-f2437775582a
+
+	measure 'Selected Mean Predicted Repeat' =
+			IF(
+			    [Show Full-Test Interval] = 1,
+			    CALCULATE(
+			        MAX(evaluation_probability[mean_predicted_repeat]),
+			        evaluation_probability[method] = "full_logistic_c0.1"
+			    )
+			)
+		formatString: 0.00%
+		lineageTag: f186ef49-eea5-4894-ad9c-b941fda81853
+
+	measure 'Observed Test Repeat' =
+			IF(
+			    [Show Full-Test Interval] = 1,
+			    CALCULATE(
+			        MAX(evaluation_probability[observed_repeat_rate]),
+			        evaluation_probability[method] = "full_logistic_c0.1"
+			    )
+			)
+		formatString: 0.00%
+		lineageTag: 57e8d50b-c228-4b94-b966-77fea60caf25
+
+	column month_start
+		dataType: dateTime
+		formatString: Long Date
+		lineageTag: 9face42f-cf1d-4ac6-9953-eb55bd60122d
+		summarizeBy: none
+		sourceColumn: month_start
+
+		variation Variation
+			isDefault
+			relationship: 3f3ee122-4906-4697-b834-387f870cea7b
+			defaultHierarchy: LocalDateTable_e7e20586-80ba-4ee1-83b0-912f07bcb594.'Date Hierarchy'
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column complete_month
+		dataType: boolean
+		lineageTag: 36c5a822-22f3-4f39-997e-ca9aec05bf6a
+		summarizeBy: none
+		sourceColumn: complete_month
+
+	partition dim_month = m
+		mode: import
+		source = ImportCsv("dim_month.csv", {{"month_start", type date}, {"complete_month", type logical}})

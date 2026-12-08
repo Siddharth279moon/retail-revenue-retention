@@ -1,0 +1,257 @@
+{
+  "selected_candidate": "full_logistic_c0.1",
+  "selected_family": "full_logistic",
+  "selected_settings": {
+    "C": 0.1
+  },
+  "best_point_estimate_primary": 0.8403436988543371,
+  "selected_primary": 0.8403436988543371,
+  "near_tie_tolerance": 0.01,
+  "recency_logistic_reference": "recency_logistic_c0.1",
+  "full_logistic_explanation_candidate": "full_logistic_c0.1",
+  "boosting_explanation_candidate": "hist_gradient_boosting_1",
+  "paired_customer_cluster_bootstrap": {
+    "recency_rule": {
+      "difference_mean": 0.1704628710099447,
+      "percentile_2_5": 0.11824607329842925,
+      "percentile_97_5": 0.23300218056796992,
+      "replicates": 400
+    },
+    "recency_logistic_c0.1": {
+      "difference_mean": 0.1704628710099447,
+      "percentile_2_5": 0.11824607329842925,
+      "percentile_97_5": 0.23300218056796992,
+      "replicates": 400
+    }
+  },
+  "full_logistic_coefficients": [
+    {
+      "feature": "purchase_gap_observations",
+      "standardized_coefficient_for_repeat": 0.635135862816437
+    },
+    {
+      "feature": "average_purchase_invoice_value_90d",
+      "standardized_coefficient_for_repeat": 0.5308506631550242
+    },
+    {
+      "feature": "gross_purchase_sales_90d",
+      "standardized_coefficient_for_repeat": -0.4901758659364489
+    },
+    {
+      "feature": "purchase_invoices_90d",
+      "standardized_coefficient_for_repeat": 0.438734823100586
+    },
+    {
+      "feature": "typical_purchase_gap_days",
+      "standardized_coefficient_for_repeat": -0.23313834404906814
+    },
+    {
+      "feature": "gross_purchase_sales_30d",
+      "standardized_coefficient_for_repeat": 0.13486209039840094
+    },
+    {
+      "feature": "purchase_invoices_60d",
+      "standardized_coefficient_for_repeat": 0.12009821853414446
+    },
+    {
+      "feature": "purchase_invoices_30d",
+      "standardized_coefficient_for_repeat": -0.11306295298884642
+    },
+    {
+      "feature": "distinct_products_90d",
+      "standardized_coefficient_for_repeat": 0.06805979948619716
+    },
+    {
+      "feature": "days_since_first_observed_purchase",
+      "standardized_coefficient_for_repeat": -0.06543913165951834
+    },
+    {
+      "feature": "posted_merchandise_credits_90d",
+      "standardized_coefficient_for_repeat": 0.06458412524404929
+    },
+    {
+      "feature": "purchase_gap_unavailable",
+      "standardized_coefficient_for_repeat": -0.062413539159636565
+    },
+    {
+      "feature": "days_since_last_purchase",
+      "standardized_coefficient_for_repeat": -0.04186600019963225
+    },
+    {
+      "feature": "gross_purchase_sales_60d",
+      "standardized_coefficient_for_repeat": -0.013582945351025584
+    }
+  ],
+  "boosting_validation_permutation_importance": [
+    {
+      "feature": "typical_purchase_gap_days",
+      "average_precision_drop_repeat": 0.12637868304932295,
+      "repeat_std": 0.007630637200953251
+    },
+    {
+      "feature": "purchase_gap_observations",
+      "average_precision_drop_repeat": 0.03334116159514844,
+      "repeat_std": 0.004817864501341463
+    },
+    {
+      "feature": "gross_purchase_sales_90d",
+      "average_precision_drop_repeat": 0.0075950317349429515,
+      "repeat_std": 0.0018551041022014064
+    },
+    {
+      "feature": "days_since_last_purchase",
+      "average_precision_drop_repeat": 0.0041574472322153016,
+      "repeat_std": 0.001148691426678067
+    },
+    {
+      "feature": "gross_purchase_sales_60d",
+      "average_precision_drop_repeat": 0.0019722789056754544,
+      "repeat_std": 8.85047044156259e-05
+    },
+    {
+      "feature": "posted_merchandise_credits_90d",
+      "average_precision_drop_repeat": 0.0011442742620766388,
+      "repeat_std": 0.000599036859857021
+    },
+    {
+      "feature": "distinct_products_90d",
+      "average_precision_drop_repeat": 0.001124379373494892,
+      "repeat_std": 0.0005462059096182595
+    },
+    {
+      "feature": "purchase_invoices_90d",
+      "average_precision_drop_repeat": 0.0010339020617118333,
+      "repeat_std": 0.0005257330524706872
+    },
+    {
+      "feature": "purchase_invoices_30d",
+      "average_precision_drop_repeat": 0.0007500807444239532,
+      "repeat_std": 0.000505839415906947
+    },
+    {
+      "feature": "gross_purchase_sales_30d",
+      "average_precision_drop_repeat": 0.00046677933259316645,
+      "repeat_std": 0.00012207635761483053
+    },
+    {
+      "feature": "average_purchase_invoice_value_90d",
+      "average_precision_drop_repeat": 0.0002240922735667524,
+      "repeat_std": 0.001173163543012376
+    },
+    {
+      "feature": "purchase_invoices_60d",
+      "average_precision_drop_repeat": 0.0002121025046213365,
+      "repeat_std": 0.00012753311532684292
+    },
+    {
+      "feature": "days_since_first_observed_purchase",
+      "average_precision_drop_repeat": -0.0010028516156684875,
+      "repeat_std": 0.0015171428688733153
+    }
+  ],
+  "validation_examples": [
+    {
+      "method": "full_logistic_c0.1",
+      "month": "2011-05-01",
+      "case": "review_found_inactivity",
+      "rank": 1,
+      "repeat_purchase_60d": 0,
+      "inactivity_score": 0.9499030732901708,
+      "days_since_last_purchase": 60.59236111111111,
+      "purchase_invoices_90d": 1,
+      "gross_purchase_sales_90d": 79.2,
+      "purchase_gap_unavailable": false
+    },
+    {
+      "method": "full_logistic_c0.1",
+      "month": "2011-05-01",
+      "case": "reviewed_but_repeated",
+      "rank": 4,
+      "repeat_purchase_60d": 1,
+      "inactivity_score": 0.9331068388379514,
+      "days_since_last_purchase": 85.47430555555556,
+      "purchase_invoices_90d": 1,
+      "gross_purchase_sales_90d": 315.0,
+      "purchase_gap_unavailable": false
+    },
+    {
+      "method": "full_logistic_c0.1",
+      "month": "2011-05-01",
+      "case": "unreviewed_inactivity",
+      "rank": 190,
+      "repeat_purchase_60d": 0,
+      "inactivity_score": 0.7884207227623027,
+      "days_since_last_purchase": 52.47291666666667,
+      "purchase_invoices_90d": 1,
+      "gross_purchase_sales_90d": 122.54,
+      "purchase_gap_unavailable": true
+    },
+    {
+      "method": "full_logistic_c0.1",
+      "month": "2011-05-01",
+      "case": "unreviewed_repeat",
+      "rank": 189,
+      "repeat_purchase_60d": 1,
+      "inactivity_score": 0.7889415578137897,
+      "days_since_last_purchase": 61.55555555555556,
+      "purchase_invoices_90d": 1,
+      "gross_purchase_sales_90d": 103.65,
+      "purchase_gap_unavailable": false
+    },
+    {
+      "method": "full_logistic_c0.1",
+      "month": "2011-06-01",
+      "case": "review_found_inactivity",
+      "rank": 1,
+      "repeat_purchase_60d": 0,
+      "inactivity_score": 0.9564394638800985,
+      "days_since_last_purchase": 89.56527777777778,
+      "purchase_invoices_90d": 1,
+      "gross_purchase_sales_90d": 137.1,
+      "purchase_gap_unavailable": false
+    },
+    {
+      "method": "full_logistic_c0.1",
+      "month": "2011-06-01",
+      "case": "reviewed_but_repeated",
+      "rank": 17,
+      "repeat_purchase_60d": 1,
+      "inactivity_score": 0.9263365493326916,
+      "days_since_last_purchase": 79.33680555555556,
+      "purchase_invoices_90d": 1,
+      "gross_purchase_sales_90d": 142.0,
+      "purchase_gap_unavailable": false
+    },
+    {
+      "method": "full_logistic_c0.1",
+      "month": "2011-06-01",
+      "case": "unreviewed_inactivity",
+      "rank": 196,
+      "repeat_purchase_60d": 0,
+      "inactivity_score": 0.7900706504084465,
+      "days_since_last_purchase": 77.51041666666667,
+      "purchase_invoices_90d": 1,
+      "gross_purchase_sales_90d": 170.75,
+      "purchase_gap_unavailable": false
+    },
+    {
+      "method": "full_logistic_c0.1",
+      "month": "2011-06-01",
+      "case": "unreviewed_repeat",
+      "rank": 207,
+      "repeat_purchase_60d": 1,
+      "inactivity_score": 0.787143977359577,
+      "days_since_last_purchase": 81.59791666666666,
+      "purchase_invoices_90d": 1,
+      "gross_purchase_sales_90d": 310.0,
+      "purchase_gap_unavailable": true
+    }
+  ],
+  "calibration_candidates": [
+    "constant",
+    "recency_logistic_c0.1",
+    "full_logistic_c0.1",
+    "hist_gradient_boosting_1"
+  ],
+  "test_rows_skipped_before_feature_label_parsing": 6083
+}

@@ -1,0 +1,141 @@
+{
+  "passed": 27,
+  "failed": 0,
+  "checks": [
+    {
+      "name": "configured schedule has 12 train, 2 validation, 3 test months",
+      "passed": true,
+      "detail": "coverage adjustment removed only March 2010"
+    },
+    {
+      "name": "frozen split dates retain the coverage-based schedule",
+      "passed": true,
+      "detail": "train April 2010\u2013March 2011; validation May/June 2011; test August\u2013October 2011"
+    },
+    {
+      "name": "local export matches recorded fingerprint",
+      "passed": true,
+      "detail": "123051237778e7e09bccf20014bc89b838bc6c04e5206a15802161e00ea52e35"
+    },
+    {
+      "name": "manifest input fingerprints match files",
+      "passed": true,
+      "detail": "source policy, config, dictionary, and SQL"
+    },
+    {
+      "name": "every selected scoring window is observed",
+      "passed": true,
+      "detail": "source 2009-12-01 07:45:00 through 2011-12-09 12:50:00"
+    },
+    {
+      "name": "train and validation labels mature before next split",
+      "passed": true,
+      "detail": "last train end 2011-04-30; first validation 2011-05-01; last validation end 2011-07-31; first test 2011-08-01"
+    },
+    {
+      "name": "database scoring dates equal frozen configuration",
+      "passed": true,
+      "detail": "17 first-of-month timestamps"
+    },
+    {
+      "name": "unique snapshot feature keys",
+      "passed": true,
+      "detail": "violating rows: 0"
+    },
+    {
+      "name": "unique observed outcome keys",
+      "passed": true,
+      "detail": "violating rows: 0"
+    },
+    {
+      "name": "unique split membership keys",
+      "passed": true,
+      "detail": "violating rows: 0"
+    },
+    {
+      "name": "all three model layers have the same keys",
+      "passed": true,
+      "detail": "violating rows: 0"
+    },
+    {
+      "name": "each snapshot is exactly 90-day purchase eligible",
+      "passed": true,
+      "detail": "violating rows: 0"
+    },
+    {
+      "name": "no eligible customer snapshot is omitted",
+      "passed": true,
+      "detail": "violating rows: 0"
+    },
+    {
+      "name": "feature source timestamps precede scoring",
+      "passed": true,
+      "detail": "violating rows: 0"
+    },
+    {
+      "name": "outcomes lie in half-open 60-day window",
+      "passed": true,
+      "detail": "violating rows: 0"
+    },
+    {
+      "name": "every outcome has complete follow-up",
+      "passed": true,
+      "detail": "violating rows: 0"
+    },
+    {
+      "name": "purchase counts and amounts reconcile without joins",
+      "passed": true,
+      "detail": "violating rows: 0"
+    },
+    {
+      "name": "outcome invoice counts reconcile independently",
+      "passed": true,
+      "detail": "violating rows: 0"
+    },
+    {
+      "name": "feature window ordering and nonzero eligibility",
+      "passed": true,
+      "detail": "violating rows: 0"
+    },
+    {
+      "name": "invoice source is unique and matches Phase B",
+      "passed": true,
+      "detail": "violating rows: 0"
+    },
+    {
+      "name": "truncation reproduces selected historical features",
+      "passed": true,
+      "detail": "17 scoring months checked; mismatches: []"
+    },
+    {
+      "name": "half-open purchase boundary fixtures",
+      "passed": true,
+      "detail": "90-day feature invoices, feature amount, 60-day outcome invoices: (2, Decimal('3'), 2)"
+    },
+    {
+      "name": "isolated future mutation leaves historical features unchanged",
+      "passed": true,
+      "detail": "before=(1, Decimal('7'), 0); after=(1, Decimal('7'), 1)"
+    },
+    {
+      "name": "isolated future mutation changes only an in-window outcome",
+      "passed": true,
+      "detail": "before=0; inside=1; exclusive end=1"
+    },
+    {
+      "name": "future product and credit lines leave pre-score features unchanged",
+      "passed": true,
+      "detail": "before=(1, Decimal('2')); after=(1, Decimal('2'))"
+    },
+    {
+      "name": "monthly eligible population equals snapshot rows",
+      "passed": true,
+      "detail": "17 scoring months"
+    },
+    {
+      "name": "manifest export count equals database snapshot count",
+      "passed": true,
+      "detail": "35507"
+    }
+  ]
+}

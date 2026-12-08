@@ -1,0 +1,38 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
+  "name": "d2a942acfb65e61df848",
+  "position": {
+    "x": 965,
+    "y": 155,
+    "z": 5,
+    "height": 150,
+    "width": 275,
+    "tabOrder": 5
+  },
+  "visual": {
+    "visualType": "cardVisual",
+    "drillFilterOtherVisuals": true,
+    "query": {
+      "queryState": {
+        "Data": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "dim_month"
+                    }
+                  },
+                  "Property": "Equal-Month Difference pp"
+                }
+              },
+              "queryRef": "dim_month.Equal-Month Difference pp",
+              "nativeQueryRef": "Equal-Month Difference pp"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

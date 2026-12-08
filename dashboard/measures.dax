@@ -1,0 +1,213 @@
+// Enter each measure separately in Power BI Desktop. Page 1 measures use the
+// one-way dim_month relationship and exclude the partial December 2011 month.
+
+Gross Merchandise Sales =
+CALCULATE(SUM(monthly_sales[gross_sales]), KEEPFILTERS(dim_month[complete_month] = TRUE()))
+
+Posted Credit Magnitude =
+CALCULATE(SUM(monthly_sales[credit_magnitude]), KEEPFILTERS(dim_month[complete_month] = TRUE()))
+
+Net Merchandise Sales =
+CALCULATE(SUM(monthly_sales[net_sales]), KEEPFILTERS(dim_month[complete_month] = TRUE()))
+
+Purchase Invoice Count =
+CALCULATE(SUM(monthly_sales[purchase_invoices]), KEEPFILTERS(dim_month[complete_month] = TRUE()))
+
+Average Purchase Invoice Value =
+DIVIDE([Gross Merchandise Sales], [Purchase Invoice Count])
+
+Identified Gross Sales =
+CALCULATE(
+    SUM(sales_coverage[gross_sales]),
+    KEEPFILTERS(dim_month[complete_month] = TRUE()),
+    sales_coverage[id_status] = "Identified"
+)
+
+Unidentified Gross Sales =
+CALCULATE(
+    SUM(sales_coverage[gross_sales]),
+    KEEPFILTERS(dim_month[complete_month] = TRUE()),
+    sales_coverage[id_status] = "Unidentified"
+)
+
+Identified Sales Coverage =
+DIVIDE([Identified Gross Sales], [Gross Merchandise Sales])
+
+// Only show these monthly concentration measures at one month at a time.
+// The top ten in separate months need not be the same ten customers.
+Monthly Top 10 Share =
+IF(
+    HASONEVALUE(dim_month[month_start]),
+    CALCULATE(MAX(customer_concentration[top_10_share]), KEEPFILTERS(dim_month[complete_month] = TRUE()))
+)
+
+Monthly Top 1 Percent Share =
+IF(
+    HASONEVALUE(dim_month[month_start]),
+    CALCULATE(MAX(customer_concentration[top_1_percent_share]), KEEPFILTERS(dim_month[complete_month] = TRUE()))
+)
+
+Original Cohort Size =
+SUM(cohort_sizes[cohort_size])
+
+// One cell per cohort and month index. Blank remains blank for future/partial months.
+Cohort Retention =
+MAX(cohort_retention[retention_rate])
+
+Complete Follow-up Customers =
+SUM(cohort_repeat_60d[eligible_complete_follow_up])
+
+First-Purchase Repeat Customers =
+SUM(cohort_repeat_60d[repeat_customers])
+
+First-Purchase 60-Day Repeat Share =
+DIVIDE([First-Purchase Repeat Customers], [Complete Follow-up Customers])
+
+// Page 3 uses a single-select scoring month and disconnected capacity slicer.
+Review List Flag =
+IF(
+    SELECTEDVALUE(review_capacity[capacity_label], "10%") = "20%",
+    IF(SELECTEDVALUE(review_accounts[in_top_20pct], FALSE()), 1, 0),
+    IF(SELECTEDVALUE(review_accounts[in_top_10pct], FALSE()), 1, 0)
+)
+
+Review Slots =
+IF(
+    SELECTEDVALUE(review_capacity[capacity_label], "10%") = "20%",
+    CALCULATE(COUNTROWS(review_accounts), review_accounts[in_top_20pct] = TRUE()),
+    CALCULATE(COUNTROWS(review_accounts), review_accounts[in_top_10pct] = TRUE())
+)
+
+Eligible Review Accounts =
+COUNTROWS(review_accounts)
+
+Refresh Timestamp UTC =
+SELECTEDVALUE(dashboard_refresh[exported_at_utc])
+
+// Page 4 is the fixed 10% evaluation. All averages use unrounded values.
+Monthly Review Precision =
+MAX(evaluation_review[precision])
+
+Monthly Review Slots =
+MAX(evaluation_review[review_slots])
+
+Monthly Inactive Captured =
+MAX(evaluation_review[inactive_captured])
+
+Monthly Background Prevalence =
+MAX(evaluation_review[background_inactivity_prevalence])
+
+Selected Equal-Month Precision =
+AVERAGEX(
+    VALUES(evaluation_review[scoring_month]),
+    CALCULATE(
+        MAX(evaluation_review[precision]),
+        evaluation_review[method] = "full_logistic_c0.1",
+        evaluation_review[capacity_label] = "10%"
+    )
+)
+
+Recency Equal-Month Precision =
+AVERAGEX(
+    VALUES(evaluation_review[scoring_month]),
+    CALCULATE(
+        MAX(evaluation_review[precision]),
+        evaluation_review[method] = "recency_rule",
+        evaluation_review[capacity_label] = "10%"
+    )
+)
+
+Equal-Month Difference pp =
+100 * ([Selected Equal-Month Precision] - [Recency Equal-Month Precision])
+
+Selected Inactive Captured =
+CALCULATE(
+    SUM(evaluation_review[inactive_captured]),
+    evaluation_review[method] = "full_logistic_c0.1",
+    evaluation_review[capacity_label] = "10%"
+)
+
+Recency Inactive Captured =
+CALCULATE(
+    SUM(evaluation_review[inactive_captured]),
+    evaluation_review[method] = "recency_rule",
+    evaluation_review[capacity_label] = "10%"
+)
+
+Selected Review Slots =
+CALCULATE(
+    SUM(evaluation_review[review_slots]),
+    evaluation_review[method] = "full_logistic_c0.1",
+    evaluation_review[capacity_label] = "10%"
+)
+
+Recency Review Slots =
+CALCULATE(
+    SUM(evaluation_review[review_slots]),
+    evaluation_review[method] = "recency_rule",
+    evaluation_review[capacity_label] = "10%"
+)
+
+Selected Pooled Precision =
+DIVIDE([Selected Inactive Captured], [Selected Review Slots])
+
+Recency Pooled Precision =
+DIVIDE([Recency Inactive Captured], [Recency Review Slots])
+
+Background Inactivity Prevalence =
+AVERAGEX(
+    VALUES(evaluation_review[scoring_month]),
+    CALCULATE(MAX(evaluation_review[background_inactivity_prevalence]))
+)
+
+// The bootstrap interval belongs only to all three months at 10% capacity.
+Show Full-Test Interval =
+IF(
+    COUNTROWS(VALUES(evaluation_review[scoring_month])) = 3
+        && SELECTEDVALUE(evaluation_review[capacity_label]) = "10%"
+        && NOT(ISFILTERED(evaluation_review[method])),
+    1,
+    0
+)
+
+Interval Lower pp =
+IF([Show Full-Test Interval] = 1, 100 * MAX(evaluation_interval[bootstrap_lower]))
+
+Interval Upper pp =
+IF([Show Full-Test Interval] = 1, 100 * MAX(evaluation_interval[bootstrap_upper]))
+
+Selected Brier Score =
+IF(
+    [Show Full-Test Interval] = 1,
+    CALCULATE(
+        MAX(evaluation_probability[brier_repeat]),
+        evaluation_probability[method] = "full_logistic_c0.1"
+    )
+)
+
+Selected Log Loss =
+IF(
+    [Show Full-Test Interval] = 1,
+    CALCULATE(
+        MAX(evaluation_probability[log_loss_repeat]),
+        evaluation_probability[method] = "full_logistic_c0.1"
+    )
+)
+
+Selected Mean Predicted Repeat =
+IF(
+    [Show Full-Test Interval] = 1,
+    CALCULATE(
+        MAX(evaluation_probability[mean_predicted_repeat]),
+        evaluation_probability[method] = "full_logistic_c0.1"
+    )
+)
+
+Observed Test Repeat =
+IF(
+    [Show Full-Test Interval] = 1,
+    CALCULATE(
+        MAX(evaluation_probability[observed_repeat_rate]),
+        evaluation_probability[method] = "full_logistic_c0.1"
+    )
+)

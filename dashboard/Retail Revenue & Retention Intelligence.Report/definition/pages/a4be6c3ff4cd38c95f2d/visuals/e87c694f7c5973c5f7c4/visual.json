@@ -1,0 +1,38 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
+  "name": "e87c694f7c5973c5f7c4",
+  "position": {
+    "x": 1190,
+    "y": 155,
+    "z": 5,
+    "height": 155,
+    "width": 290,
+    "tabOrder": 5
+  },
+  "visual": {
+    "visualType": "cardVisual",
+    "drillFilterOtherVisuals": true,
+    "query": {
+      "queryState": {
+        "Data": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "dim_month"
+                    }
+                  },
+                  "Property": "Review Slots"
+                }
+              },
+              "queryRef": "dim_month.Review Slots",
+              "nativeQueryRef": "Review Slots"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

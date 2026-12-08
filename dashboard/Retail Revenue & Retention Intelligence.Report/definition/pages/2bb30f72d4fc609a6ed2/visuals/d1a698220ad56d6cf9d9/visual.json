@@ -1,0 +1,38 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
+  "name": "d1a698220ad56d6cf9d9",
+  "position": {
+    "x": 830,
+    "y": 325,
+    "z": 11,
+    "height": 145,
+    "width": 245,
+    "tabOrder": 11
+  },
+  "visual": {
+    "visualType": "cardVisual",
+    "drillFilterOtherVisuals": true,
+    "query": {
+      "queryState": {
+        "Data": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "dim_month"
+                    }
+                  },
+                  "Property": "Selected Brier Score"
+                }
+              },
+              "queryRef": "dim_month.Selected Brier Score",
+              "nativeQueryRef": "Selected Brier Score"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

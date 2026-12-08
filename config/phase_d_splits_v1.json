@@ -1,0 +1,16 @@
+{
+  "version": "phase_d_v1",
+  "scoring_time": "00:00:00",
+  "timestamp_convention": "source InvoiceDate without an assumed timezone",
+  "lookback_days": 90,
+  "outcome_days": 60,
+  "train_months": [
+    "2010-04-01", "2010-05-01", "2010-06-01", "2010-07-01",
+    "2010-08-01", "2010-09-01", "2010-10-01", "2010-11-01",
+    "2010-12-01", "2011-01-01", "2011-02-01", "2011-03-01"
+  ],
+  "validation_months": ["2011-05-01", "2011-06-01"],
+  "test_months": ["2011-08-01", "2011-09-01", "2011-10-01"],
+  "omitted_months": ["2011-04-01", "2011-07-01"],
+  "coverage_adjustment": "The proposed 2010-03-01 training date was removed: its 90-day lookback begins 2009-12-01 00:00, before the first canonical timestamp 2009-12-01 07:45. No outcome or model result was used to make this change."
+}

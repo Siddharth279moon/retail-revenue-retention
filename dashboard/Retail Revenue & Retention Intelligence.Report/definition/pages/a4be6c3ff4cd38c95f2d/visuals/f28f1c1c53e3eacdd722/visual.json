@@ -1,0 +1,38 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
+  "name": "f28f1c1c53e3eacdd722",
+  "position": {
+    "x": 850,
+    "y": 155,
+    "z": 4,
+    "height": 155,
+    "width": 305,
+    "tabOrder": 4
+  },
+  "visual": {
+    "visualType": "cardVisual",
+    "drillFilterOtherVisuals": true,
+    "query": {
+      "queryState": {
+        "Data": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "dim_month"
+                    }
+                  },
+                  "Property": "Eligible Review Accounts"
+                }
+              },
+              "queryRef": "dim_month.Eligible Review Accounts",
+              "nativeQueryRef": "Eligible Review Accounts"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

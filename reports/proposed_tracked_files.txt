@@ -1,0 +1,253 @@
+# Proposed Git paths; generated from local file inventory, not staged
+.env.example
+.gitignore
+AGENTS.md
+README.md
+config/phase_d_splits_v1.json
+config/phase_e1_evaluation_v1.json
+config/phase_e2_evaluation_v1.json
+dashboard/README.md
+dashboard/Retail Revenue & Retention Intelligence.Report/.platform
+dashboard/Retail Revenue & Retention Intelligence.Report/StaticResources/SharedResources/BaseThemes/Fluent2-CY26SU11.json
+dashboard/Retail Revenue & Retention Intelligence.Report/definition.pbir
+dashboard/Retail Revenue & Retention Intelligence.Report/definition/pages/2bb30f72d4fc609a6ed2/page.json
+dashboard/Retail Revenue & Retention Intelligence.Report/definition/pages/2bb30f72d4fc609a6ed2/visuals/0fec0b291f9f60ad99c1/visual.json
+dashboard/Retail Revenue & Retention Intelligence.Report/definition/pages/2bb30f72d4fc609a6ed2/visuals/28a15bfd10e36b12f6dd/visual.json
+dashboard/Retail Revenue & Retention Intelligence.Report/definition/pages/2bb30f72d4fc609a6ed2/visuals/37d754852c857c643d8e/visual.json
+dashboard/Retail Revenue & Retention Intelligence.Report/definition/pages/2bb30f72d4fc609a6ed2/visuals/4997c562c290a4c8c5a1/visual.json
+dashboard/Retail Revenue & Retention Intelligence.Report/definition/pages/2bb30f72d4fc609a6ed2/visuals/4ca0040febccae2008fe/visual.json
+dashboard/Retail Revenue & Retention Intelligence.Report/definition/pages/2bb30f72d4fc609a6ed2/visuals/600b107d50e71cea637f/visual.json
+dashboard/Retail Revenue & Retention Intelligence.Report/definition/pages/2bb30f72d4fc609a6ed2/visuals/642e64e440ec70052dd9/visual.json
+dashboard/Retail Revenue & Retention Intelligence.Report/definition/pages/2bb30f72d4fc609a6ed2/visuals/7a7ae9d8364fa57a8885/visual.json
+dashboard/Retail Revenue & Retention Intelligence.Report/definition/pages/2bb30f72d4fc609a6ed2/visuals/852199fd58eff8259fda/visual.json
+dashboard/Retail Revenue & Retention Intelligence.Report/definition/pages/2bb30f72d4fc609a6ed2/visuals/b36989e2061952c1ab23/visual.json
+dashboard/Retail Revenue & Retention Intelligence.Report/definition/pages/2bb30f72d4fc609a6ed2/visuals/b6df2ac664701630ec61/visual.json
+dashboard/Retail Revenue & Retention Intelligence.Report/definition/pages/2bb30f72d4fc609a6ed2/visuals/bae3b260403bab893f72/visual.json
+dashboard/Retail Revenue & Retention Intelligence.Report/definition/pages/2bb30f72d4fc609a6ed2/visuals/d1a698220ad56d6cf9d9/visual.json
+dashboard/Retail Revenue & Retention Intelligence.Report/definition/pages/2bb30f72d4fc609a6ed2/visuals/d2a942acfb65e61df848/visual.json
+dashboard/Retail Revenue & Retention Intelligence.Report/definition/pages/2bb30f72d4fc609a6ed2/visuals/d9f888cb1e055f076ebe/visual.json
+dashboard/Retail Revenue & Retention Intelligence.Report/definition/pages/2bb30f72d4fc609a6ed2/visuals/e03a06f9d925ffb073fa/visual.json
+dashboard/Retail Revenue & Retention Intelligence.Report/definition/pages/2bb30f72d4fc609a6ed2/visuals/e3f12ba6825437d2a9e7/visual.json
+dashboard/Retail Revenue & Retention Intelligence.Report/definition/pages/2bb30f72d4fc609a6ed2/visuals/e89bbea9773d36b06924/visual.json
+dashboard/Retail Revenue & Retention Intelligence.Report/definition/pages/2bb30f72d4fc609a6ed2/visuals/e93709892239d4f4256c/visual.json
+dashboard/Retail Revenue & Retention Intelligence.Report/definition/pages/2bb30f72d4fc609a6ed2/visuals/ef11afd3b3009937038b/visual.json
+dashboard/Retail Revenue & Retention Intelligence.Report/definition/pages/a4be6c3ff4cd38c95f2d/page.json
+dashboard/Retail Revenue & Retention Intelligence.Report/definition/pages/a4be6c3ff4cd38c95f2d/visuals/0665f37a09d2116779ab/visual.json
+dashboard/Retail Revenue & Retention Intelligence.Report/definition/pages/a4be6c3ff4cd38c95f2d/visuals/1bc79c26dcada1bec8ff/visual.json
+dashboard/Retail Revenue & Retention Intelligence.Report/definition/pages/a4be6c3ff4cd38c95f2d/visuals/2003217b8fc5c7ec05fb/visual.json
+dashboard/Retail Revenue & Retention Intelligence.Report/definition/pages/a4be6c3ff4cd38c95f2d/visuals/482a0ebff2840336bbab/visual.json
+dashboard/Retail Revenue & Retention Intelligence.Report/definition/pages/a4be6c3ff4cd38c95f2d/visuals/b1a7a09bb73a03097a1c/visual.json
+dashboard/Retail Revenue & Retention Intelligence.Report/definition/pages/a4be6c3ff4cd38c95f2d/visuals/d814f5ccb80adea3297d/visual.json
+dashboard/Retail Revenue & Retention Intelligence.Report/definition/pages/a4be6c3ff4cd38c95f2d/visuals/e589b0606e7b84129f55/visual.json
+dashboard/Retail Revenue & Retention Intelligence.Report/definition/pages/a4be6c3ff4cd38c95f2d/visuals/e87c694f7c5973c5f7c4/visual.json
+dashboard/Retail Revenue & Retention Intelligence.Report/definition/pages/a4be6c3ff4cd38c95f2d/visuals/f28f1c1c53e3eacdd722/visual.json
+dashboard/Retail Revenue & Retention Intelligence.Report/definition/pages/a4be6c3ff4cd38c95f2d/visuals/f4fbc36ccd183f4ff661/visual.json
+dashboard/Retail Revenue & Retention Intelligence.Report/definition/pages/eb429e327875782597fd/page.json
+dashboard/Retail Revenue & Retention Intelligence.Report/definition/pages/eb429e327875782597fd/visuals/0181cd5862dfeed94060/visual.json
+dashboard/Retail Revenue & Retention Intelligence.Report/definition/pages/eb429e327875782597fd/visuals/0c3731f3bb09a3d5379d/visual.json
+dashboard/Retail Revenue & Retention Intelligence.Report/definition/pages/eb429e327875782597fd/visuals/5b5c531439a2da50a603/visual.json
+dashboard/Retail Revenue & Retention Intelligence.Report/definition/pages/eb429e327875782597fd/visuals/722bdebb0639d285a3e0/visual.json
+dashboard/Retail Revenue & Retention Intelligence.Report/definition/pages/eb429e327875782597fd/visuals/7b5b390fd0552c11d866/visual.json
+dashboard/Retail Revenue & Retention Intelligence.Report/definition/pages/eb429e327875782597fd/visuals/8d611c5f830d74fe82ae/visual.json
+dashboard/Retail Revenue & Retention Intelligence.Report/definition/pages/eb429e327875782597fd/visuals/9bb2b4923ff824c75978/visual.json
+dashboard/Retail Revenue & Retention Intelligence.Report/definition/pages/eb429e327875782597fd/visuals/a7ec2f9f7248439b3a2e/visual.json
+dashboard/Retail Revenue & Retention Intelligence.Report/definition/pages/eb429e327875782597fd/visuals/ce9531a8198dc09ae9c7/visual.json
+dashboard/Retail Revenue & Retention Intelligence.Report/definition/pages/eb429e327875782597fd/visuals/dfed8775f2186be92e7a/visual.json
+dashboard/Retail Revenue & Retention Intelligence.Report/definition/pages/eb429e327875782597fd/visuals/ee842439be91e45aa257/visual.json
+dashboard/Retail Revenue & Retention Intelligence.Report/definition/pages/fdbb2ccd5bb452a25991/page.json
+dashboard/Retail Revenue & Retention Intelligence.Report/definition/pages/fdbb2ccd5bb452a25991/visuals/0328668613a877d214b7/visual.json
+dashboard/Retail Revenue & Retention Intelligence.Report/definition/pages/fdbb2ccd5bb452a25991/visuals/04d55a9100458d0d82be/visual.json
+dashboard/Retail Revenue & Retention Intelligence.Report/definition/pages/fdbb2ccd5bb452a25991/visuals/13e88d0173d898ff3484/visual.json
+dashboard/Retail Revenue & Retention Intelligence.Report/definition/pages/fdbb2ccd5bb452a25991/visuals/19537ec79770ddc0a4cf/visual.json
+dashboard/Retail Revenue & Retention Intelligence.Report/definition/pages/fdbb2ccd5bb452a25991/visuals/411a2efc9956c61096ad/visual.json
+dashboard/Retail Revenue & Retention Intelligence.Report/definition/pages/fdbb2ccd5bb452a25991/visuals/4246e9e27f9a8a5d3d6a/visual.json
+dashboard/Retail Revenue & Retention Intelligence.Report/definition/pages/fdbb2ccd5bb452a25991/visuals/4b6ebfad4838e2d3b7e8/visual.json
+dashboard/Retail Revenue & Retention Intelligence.Report/definition/pages/fdbb2ccd5bb452a25991/visuals/51e3015ead185e0d424e/visual.json
+dashboard/Retail Revenue & Retention Intelligence.Report/definition/pages/fdbb2ccd5bb452a25991/visuals/60f2f256b46a2754b62f/visual.json
+dashboard/Retail Revenue & Retention Intelligence.Report/definition/pages/fdbb2ccd5bb452a25991/visuals/739d9d33958cd45e3bea/visual.json
+dashboard/Retail Revenue & Retention Intelligence.Report/definition/pages/fdbb2ccd5bb452a25991/visuals/7a528ec9f97a14a1fc5b/visual.json
+dashboard/Retail Revenue & Retention Intelligence.Report/definition/pages/fdbb2ccd5bb452a25991/visuals/9ce5723e6881a874028e/visual.json
+dashboard/Retail Revenue & Retention Intelligence.Report/definition/pages/fdbb2ccd5bb452a25991/visuals/a9e0a37aaf9864d15105/visual.json
+dashboard/Retail Revenue & Retention Intelligence.Report/definition/pages/fdbb2ccd5bb452a25991/visuals/bb61e610f7f3a8ac9c76/visual.json
+dashboard/Retail Revenue & Retention Intelligence.Report/definition/pages/fdbb2ccd5bb452a25991/visuals/f737dc28d86bc0b14749/visual.json
+dashboard/Retail Revenue & Retention Intelligence.Report/definition/pages/pages.json
+dashboard/Retail Revenue & Retention Intelligence.Report/definition/report.json
+dashboard/Retail Revenue & Retention Intelligence.Report/definition/version.json
+dashboard/Retail Revenue & Retention Intelligence.SemanticModel/.platform
+dashboard/Retail Revenue & Retention Intelligence.SemanticModel/definition.pbism
+dashboard/Retail Revenue & Retention Intelligence.SemanticModel/definition/cultures/en-IN.tmdl
+dashboard/Retail Revenue & Retention Intelligence.SemanticModel/definition/database.tmdl
+dashboard/Retail Revenue & Retention Intelligence.SemanticModel/definition/expressions.tmdl
+dashboard/Retail Revenue & Retention Intelligence.SemanticModel/definition/model.tmdl
+dashboard/Retail Revenue & Retention Intelligence.SemanticModel/definition/relationships.tmdl
+dashboard/Retail Revenue & Retention Intelligence.SemanticModel/definition/tables/DateTableTemplate_6e15c5fd-2306-4474-9829-6cfc3214e937.tmdl
+dashboard/Retail Revenue & Retention Intelligence.SemanticModel/definition/tables/LocalDateTable_156d2a79-0099-4b4c-83ef-e5fd4894c926.tmdl
+dashboard/Retail Revenue & Retention Intelligence.SemanticModel/definition/tables/LocalDateTable_574c9de1-c289-43b4-af7f-5e1c97a04845.tmdl
+dashboard/Retail Revenue & Retention Intelligence.SemanticModel/definition/tables/LocalDateTable_6bc4bef3-e168-43f9-b508-2b104f23fe5f.tmdl
+dashboard/Retail Revenue & Retention Intelligence.SemanticModel/definition/tables/LocalDateTable_a0b8c643-0768-494a-951f-73f994e159cb.tmdl
+dashboard/Retail Revenue & Retention Intelligence.SemanticModel/definition/tables/LocalDateTable_e7e20586-80ba-4ee1-83b0-912f07bcb594.tmdl
+dashboard/Retail Revenue & Retention Intelligence.SemanticModel/definition/tables/cohort_repeat_60d.tmdl
+dashboard/Retail Revenue & Retention Intelligence.SemanticModel/definition/tables/cohort_retention.tmdl
+dashboard/Retail Revenue & Retention Intelligence.SemanticModel/definition/tables/cohort_sizes.tmdl
+dashboard/Retail Revenue & Retention Intelligence.SemanticModel/definition/tables/customer_concentration.tmdl
+dashboard/Retail Revenue & Retention Intelligence.SemanticModel/definition/tables/dashboard_refresh.tmdl
+dashboard/Retail Revenue & Retention Intelligence.SemanticModel/definition/tables/dim_month.tmdl
+dashboard/Retail Revenue & Retention Intelligence.SemanticModel/definition/tables/evaluation_interval.tmdl
+dashboard/Retail Revenue & Retention Intelligence.SemanticModel/definition/tables/evaluation_probability.tmdl
+dashboard/Retail Revenue & Retention Intelligence.SemanticModel/definition/tables/evaluation_review.tmdl
+dashboard/Retail Revenue & Retention Intelligence.SemanticModel/definition/tables/monthly_sales.tmdl
+dashboard/Retail Revenue & Retention Intelligence.SemanticModel/definition/tables/review_accounts.tmdl
+dashboard/Retail Revenue & Retention Intelligence.SemanticModel/definition/tables/review_capacity.tmdl
+dashboard/Retail Revenue & Retention Intelligence.SemanticModel/definition/tables/sales_coverage.tmdl
+dashboard/Retail Revenue & Retention Intelligence.SemanticModel/diagramLayout.json
+dashboard/Retail Revenue & Retention Intelligence.pbip
+dashboard/measures.dax
+dashboard/pbir_templates/cardVisual.json
+dashboard/pbir_templates/lineChart.json
+dashboard/pbir_templates/pivotTable.json
+dashboard/pbir_templates/slicer.json
+dashboard/pbir_templates/tableEx.json
+dashboard/pbir_templates/textbox.json
+dashboard/power_query/ImportCsv.m
+dashboard/power_query/cohort_repeat_60d.m
+dashboard/power_query/cohort_retention.m
+dashboard/power_query/cohort_sizes.m
+dashboard/power_query/customer_concentration.m
+dashboard/power_query/dashboard_refresh.m
+dashboard/power_query/dim_month.m
+dashboard/power_query/evaluation_interval.m
+dashboard/power_query/evaluation_probability.m
+dashboard/power_query/evaluation_review.m
+dashboard/power_query/monthly_sales.m
+dashboard/power_query/review_accounts.m
+dashboard/power_query/review_capacity.m
+dashboard/power_query/sales_coverage.m
+docs/analysis_runbook.md
+docs/classification_rules.md
+docs/cv_bullets.md
+docs/dashboard_data_dictionary.md
+docs/data_source.md
+docs/demo_script.md
+docs/feature_dictionary.md
+docs/interview_guide.md
+docs/metric_definitions.md
+docs/outreach_experiment_proposal.md
+docs/phase_d_runbook.md
+docs/phase_e1_runbook.md
+docs/phase_e2_runbook.md
+docs/postgresql_windows.md
+docs/project_completion_checklist.md
+docs/project_plan.md
+docs/raw_loading.md
+docs/reproduction_guide.md
+docs/source_manifest.json
+docs/source_selection.md
+docs/sql_models.md
+reports/audit_summary.json
+reports/business_findings.md
+reports/data_quality_audit.md
+reports/december_2010_overlap.json
+reports/december_2010_overlap.md
+reports/duplicate_sensitivity.md
+reports/figures/01_monthly_sales.png
+reports/figures/02_customer_id_coverage.png
+reports/figures/03_identified_sales_factors.png
+reports/figures/04_customer_concentration.png
+reports/figures/05_cohort_retention.png
+reports/figures/06_credit_to_gross_ratio.png
+reports/figures/phase_e1_calibration.png
+reports/figures/phase_e1_review_precision.png
+reports/figures/phase_e2_calibration.png
+reports/figures/phase_e2_review_precision.png
+reports/monthly_rows.csv
+reports/phase_b_checks.json
+reports/phase_b_profile.json
+reports/phase_b_reconciliation.md
+reports/phase_b_test_results.md
+reports/phase_c_checks.json
+reports/phase_c_checks.md
+reports/phase_d_audit.json
+reports/phase_d_audit.md
+reports/phase_d_checks.json
+reports/phase_d_manifest.json
+reports/phase_e1_calibration.csv
+reports/phase_e1_checks.json
+reports/phase_e1_checks.md
+reports/phase_e1_comparison.csv
+reports/phase_e1_findings.md
+reports/phase_e1_model_card_draft.md
+reports/phase_e1_model_manifest.json
+reports/phase_e1_monthly.csv
+reports/phase_e1_results.json
+reports/phase_e2_aggregate.csv
+reports/phase_e2_calibration.csv
+reports/phase_e2_checks.json
+reports/phase_e2_checks.md
+reports/phase_e2_comparison.csv
+reports/phase_e2_findings.md
+reports/phase_e2_manifest.json
+reports/phase_e2_model_card.md
+reports/phase_e2_monthly.csv
+reports/phase_e2_results.json
+reports/phase_f_reconciliation.json
+reports/phase_f_reconciliation.md
+reports/phase_f_report_validation.json
+reports/phase_f_visual_verification.md
+reports/proposed_tracked_files.txt
+reports/raw_load_reconciliation.md
+reports/repository_readiness.md
+reports/stakeholder_memo.md
+reports/tables/account_review.csv
+reports/tables/cohort_retention.csv
+reports/tables/comparable_years.csv
+reports/tables/concentration_periods.csv
+reports/tables/customer_concentration.csv
+reports/tables/monthly_performance.csv
+reports/tables/query_manifest.json
+reports/tables/repeat_within_60_days.csv
+requirements.in
+requirements.lock.txt
+sql/analysis/account_review.sql
+sql/analysis/cohort_retention.sql
+sql/analysis/comparable_years.sql
+sql/analysis/concentration_periods.sql
+sql/analysis/customer_concentration.sql
+sql/analysis/monthly_performance.sql
+sql/analysis/repeat_within_60_days.sql
+sql/prediction/01_schema.sql
+sql/prediction/02_governed_sources.sql
+sql/prediction/03_snapshot_features.sql
+sql/prediction/04_outcomes.sql
+sql/prediction/05_model_export.sql
+sql/raw_schema.sql
+sql/transformations/01_canonical.sql
+sql/transformations/02_classified.sql
+sql/transformations/03_dimensions.sql
+sql/transformations/04_summaries.sql
+src/audit_workbook.py
+src/build_phase_d.py
+src/build_powerbi_report.py
+src/build_powerbi_semantic_model.py
+src/build_sql_models.py
+src/diagnose_overlap.py
+src/download_data.py
+src/export_dashboard.py
+src/load_raw.py
+src/phase_e1_metrics.py
+src/plot_phase_c.py
+src/profile_phase_b.py
+src/run_phase_c.py
+src/run_phase_e1.py
+src/run_phase_e2.py
+src/setup_local_postgres.py
+src/test_load_recovery.py
+src/verify_dashboard_report.py
+src/verify_phase_b.py
+src/verify_phase_c.py
+src/verify_phase_d.py
+src/verify_phase_e1.py
+src/verify_phase_e2.py
+src/verify_raw.py
+tests/test_audit.py
+tests/test_phase_e1_metrics.py
+tests/test_raw_loader.py

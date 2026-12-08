@@ -1,0 +1,38 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
+  "name": "722bdebb0639d285a3e0",
+  "position": {
+    "x": 1400,
+    "y": 165,
+    "z": 5,
+    "height": 150,
+    "width": 425,
+    "tabOrder": 5
+  },
+  "visual": {
+    "visualType": "cardVisual",
+    "drillFilterOtherVisuals": true,
+    "query": {
+      "queryState": {
+        "Data": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "dim_month"
+                    }
+                  },
+                  "Property": "First-Purchase 60-Day Repeat Share"
+                }
+              },
+              "queryRef": "dim_month.First-Purchase 60-Day Repeat Share",
+              "nativeQueryRef": "First-Purchase 60-Day Repeat Share"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

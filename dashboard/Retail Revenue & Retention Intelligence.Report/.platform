@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Report",
+    "displayName": "Retail Revenue & Retention Intelligence"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "18005ab9-ff35-4b85-8aed-409ae6bbb611"
+  }
+}

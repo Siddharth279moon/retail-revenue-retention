@@ -1,0 +1,28 @@
+{
+  "selected_candidate": "full_logistic_c0.1",
+  "equal_month_primary_selected": 0.768665845309831,
+  "equal_month_primary_recency": 0.5758282684212316,
+  "equal_month_primary_difference": 0.19283757688859937,
+  "pooled_selected_precision": 0.768976897689769,
+  "pooled_recency_precision": 0.5759075907590759,
+  "paired_customer_cluster_bootstrap": {
+    "recency_rule": {
+      "difference_mean": 0.1931333698950338,
+      "percentile_2_5": 0.14130286912915552,
+      "percentile_97_5": 0.24231832742301654,
+      "replicates": 400
+    },
+    "recency_logistic_c0.1": {
+      "difference_mean": 0.1931333698950338,
+      "percentile_2_5": 0.14130286912915552,
+      "percentile_97_5": 0.24231832742301654,
+      "replicates": 400
+    }
+  },
+  "historical_test_rows": 6083,
+  "scoring_months": [
+    "2011-08-01",
+    "2011-09-01",
+    "2011-10-01"
+  ]
+}

@@ -1,0 +1,96 @@
+{
+  "passed": 18,
+  "failed": 0,
+  "checks": [
+    {
+      "name": "Phase D export and source fingerprints verified",
+      "passed": true,
+      "detail": "workbook and policy files are also checked by the loader"
+    },
+    {
+      "name": "frozen E1 plan and implementation fingerprints verified",
+      "passed": true,
+      "detail": "plan, runner, metrics, dependency lock"
+    },
+    {
+      "name": "reserved test rows skipped before feature/label parsing",
+      "passed": true,
+      "detail": "25,578 training, 3,846 validation, 6,083 skipped test rows"
+    },
+    {
+      "name": "only frozen validation months reach reported predictions and metrics",
+      "passed": true,
+      "detail": "11 methods \u00d7 3846 validation rows"
+    },
+    {
+      "name": "explicit predictor allowlist excludes keys, split, and label",
+      "passed": true,
+      "detail": "13 SQL-defined predictors only"
+    },
+    {
+      "name": "comparison covers the complete frozen candidate set",
+      "passed": true,
+      "detail": "constant, recency, 6 logistic, 3 boosting"
+    },
+    {
+      "name": "probability methods have valid scores and recency has no invented probability",
+      "passed": true,
+      "detail": "inactivity = 1 \u2212 repeat probability where defined"
+    },
+    {
+      "name": "recency rule has no Brier or log-loss value",
+      "passed": true,
+      "detail": "ranking-only method"
+    },
+    {
+      "name": "constant baseline uses training repeat rate",
+      "passed": true,
+      "detail": "no validation-fitted base rate"
+    },
+    {
+      "name": "all fitted artifacts have intact hashes and training-only provenance",
+      "passed": true,
+      "detail": "3 recency logistic, 3 full logistic, 3 boosting"
+    },
+    {
+      "name": "recency logistic scaling fitted on training only",
+      "passed": true,
+      "detail": "one allowed recency predictor"
+    },
+    {
+      "name": "full logistic scaling and gap imputation use training only",
+      "passed": true,
+      "detail": "log1p+scale, training median gap, missing indicator"
+    },
+    {
+      "name": "boosting uses frozen predictors and native missing-value handling",
+      "passed": true,
+      "detail": "fixed iteration budget; no imputation or class weights"
+    },
+    {
+      "name": "saved and loaded selected model reproduces validation probabilities",
+      "passed": true,
+      "detail": "full_logistic_c0.1"
+    },
+    {
+      "name": "class 1 mapping is repeat purchase",
+      "passed": true,
+      "detail": "inactivity score is one minus class-1 probability"
+    },
+    {
+      "name": "2011-05-01 review budgets and precision reproduce",
+      "passed": true,
+      "detail": "n=1889; top 10% floor budget=188"
+    },
+    {
+      "name": "2011-06-01 review budgets and precision reproduce",
+      "passed": true,
+      "detail": "n=1957; top 10% floor budget=195"
+    },
+    {
+      "name": "equal-month primary metric matches monthly rows",
+      "passed": true,
+      "detail": "May and June weighted equally"
+    }
+  ]
+}

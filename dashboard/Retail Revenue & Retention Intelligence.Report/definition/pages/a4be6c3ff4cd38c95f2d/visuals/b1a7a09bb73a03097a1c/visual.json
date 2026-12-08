@@ -1,0 +1,215 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
+  "name": "b1a7a09bb73a03097a1c",
+  "position": {
+    "x": 50,
+    "y": 385,
+    "z": 8,
+    "height": 555,
+    "width": 1820,
+    "tabOrder": 8
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "drillFilterOtherVisuals": true,
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "review_accounts"
+                    }
+                  },
+                  "Property": "review_rank"
+                }
+              },
+              "queryRef": "review_accounts.review_rank",
+              "nativeQueryRef": "review_rank",
+              "displayName": "Rank"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "review_accounts"
+                    }
+                  },
+                  "Property": "customer_id"
+                }
+              },
+              "queryRef": "review_accounts.customer_id",
+              "nativeQueryRef": "customer_id",
+              "displayName": "Customer ID"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "review_accounts"
+                    }
+                  },
+                  "Property": "inactivity_probability"
+                }
+              },
+              "queryRef": "review_accounts.inactivity_probability",
+              "nativeQueryRef": "inactivity_probability",
+              "displayName": "Estimated 60-day inactivity probability"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "review_accounts"
+                    }
+                  },
+                  "Property": "days_since_last_purchase"
+                }
+              },
+              "queryRef": "review_accounts.days_since_last_purchase",
+              "nativeQueryRef": "days_since_last_purchase",
+              "displayName": "Days since last purchase"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "review_accounts"
+                    }
+                  },
+                  "Property": "purchase_invoices_30d"
+                }
+              },
+              "queryRef": "review_accounts.purchase_invoices_30d",
+              "nativeQueryRef": "purchase_invoices_30d",
+              "displayName": "Purchase invoices, prior 30 days"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "review_accounts"
+                    }
+                  },
+                  "Property": "purchase_invoices_90d"
+                }
+              },
+              "queryRef": "review_accounts.purchase_invoices_90d",
+              "nativeQueryRef": "purchase_invoices_90d",
+              "displayName": "Purchase invoices, prior 90 days"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "review_accounts"
+                    }
+                  },
+                  "Property": "gross_purchase_sales_90d"
+                }
+              },
+              "queryRef": "review_accounts.gross_purchase_sales_90d",
+              "nativeQueryRef": "gross_purchase_sales_90d",
+              "displayName": "Prior 90-day gross purchases"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "review_accounts"
+                    }
+                  },
+                  "Property": "posted_merchandise_credits_90d"
+                }
+              },
+              "queryRef": "review_accounts.posted_merchandise_credits_90d",
+              "nativeQueryRef": "posted_merchandise_credits_90d",
+              "displayName": "Prior 90-day posted credits"
+            }
+          ]
+        }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Column": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "review_accounts"
+                  }
+                },
+                "Property": "review_rank"
+              }
+            },
+            "direction": "Ascending"
+          }
+        ],
+        "isDefaultSort": true
+      }
+    }
+  },
+  "filterConfig": {
+    "filters": [
+      {
+        "name": "017348b2382c261c15a1",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "dim_month"
+              }
+            },
+            "Property": "Review List Flag"
+          }
+        },
+        "type": "Advanced",
+        "howCreated": "User",
+        "filter": {
+          "Version": 2,
+          "From": [
+            {
+              "Name": "d",
+              "Entity": "dim_month",
+              "Type": 0
+            }
+          ],
+          "Where": [
+            {
+              "Condition": {
+                "Comparison": {
+                  "ComparisonKind": 1,
+                  "Left": {
+                    "Measure": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Source": "d"
+                        }
+                      },
+                      "Property": "Review List Flag"
+                    }
+                  },
+                  "Right": {
+                    "Literal": {
+                      "Value": "0D"
+                    }
+                  }
+                }
+              }
+            }
+          ]
+        }
+      }
+    ]
+  }
+}

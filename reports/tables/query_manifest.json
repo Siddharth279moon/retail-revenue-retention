@@ -1,0 +1,147 @@
+{
+  "active_workbook_sha256": "bcbe73b35f5b7babf197fb0cb983a11f5d9ff929078d4aa53d171b1f2df2e980",
+  "outputs": [
+    {
+      "query": "sql/analysis/account_review.sql",
+      "query_sha256": "ab7556c8c5d1a475e8eefe2957a2413e49e6512fb58acc9c1f9e9297897dab79",
+      "csv": "reports/tables/account_review.csv",
+      "rows": 50,
+      "columns": [
+        "customer_id",
+        "cutoff_at",
+        "candidate_count",
+        "recency_days",
+        "historical_purchase_invoices",
+        "historical_gross_sales",
+        "preceding_90d_invoices",
+        "preceding_90d_gross_sales",
+        "recent_90d_invoices",
+        "recent_90d_gross_sales",
+        "invoice_count_decline"
+      ]
+    },
+    {
+      "query": "sql/analysis/cohort_retention.sql",
+      "query_sha256": "3125afa0d73038b4f621b55a345caef4c5e82c85e24232e7909ef75a1164cc1c",
+      "csv": "reports/tables/cohort_retention.csv",
+      "rows": 625,
+      "columns": [
+        "cohort_month",
+        "cohort_size",
+        "month_index",
+        "activity_month",
+        "cohort_note",
+        "observation_status",
+        "active_customers",
+        "retention_rate"
+      ]
+    },
+    {
+      "query": "sql/analysis/comparable_years.sql",
+      "query_sha256": "beef883548cce598dbc7bf1fc7f3b77ffa6bcde48f4cc98a1deafa66fb9029cb",
+      "csv": "reports/tables/comparable_years.csv",
+      "rows": 2,
+      "columns": [
+        "year",
+        "start_at",
+        "end_exclusive",
+        "gross_sales",
+        "credit_magnitude",
+        "net_sales",
+        "identified_gross_sales",
+        "unidentified_gross_sales",
+        "active_identified_customers",
+        "identified_purchase_invoices",
+        "invoices_per_active_customer",
+        "average_identified_invoice_value",
+        "credit_to_gross_ratio"
+      ]
+    },
+    {
+      "query": "sql/analysis/concentration_periods.sql",
+      "query_sha256": "69d9895329053b31cf524685cb3fe5621b054ef25330da93e534c0472e6a845c",
+      "csv": "reports/tables/concentration_periods.csv",
+      "rows": 3,
+      "columns": [
+        "period_name",
+        "start_at",
+        "end_exclusive",
+        "identified_customer_count",
+        "identified_gross_sales",
+        "top_10_sales",
+        "top_1_percent_sales",
+        "top_10_percent_sales",
+        "top_1_percent_customer_count",
+        "top_10_percent_customer_count",
+        "all_customer_gross_sales",
+        "identified_sales_coverage",
+        "top_10_share",
+        "top_1_percent_share",
+        "top_10_percent_share"
+      ]
+    },
+    {
+      "query": "sql/analysis/customer_concentration.sql",
+      "query_sha256": "c1d4dfa5c8a7764cf8eb0391648b8d8102a72126dc4d26eca688bab88dab26a9",
+      "csv": "reports/tables/customer_concentration.csv",
+      "rows": 24,
+      "columns": [
+        "month_start",
+        "identified_customer_count",
+        "identified_gross_sales",
+        "top_10_sales",
+        "top_1_percent_sales",
+        "top_10_percent_sales",
+        "top_1_percent_customer_count",
+        "top_10_percent_customer_count",
+        "all_customer_gross_sales",
+        "identified_sales_coverage",
+        "top_10_share",
+        "top_1_percent_share",
+        "top_10_percent_share"
+      ]
+    },
+    {
+      "query": "sql/analysis/monthly_performance.sql",
+      "query_sha256": "f6b9d7f179e8612b453002bd9f521093a749e4f4e818c4197e3cf46a0fa60915",
+      "csv": "reports/tables/monthly_performance.csv",
+      "rows": 25,
+      "columns": [
+        "month_start",
+        "complete_month",
+        "canonical_line_count",
+        "gross_sales",
+        "credit_magnitude",
+        "net_sales",
+        "purchase_invoices",
+        "average_purchase_invoice_value",
+        "active_identified_customers",
+        "identified_purchase_invoices",
+        "identified_gross_sales",
+        "unidentified_gross_sales",
+        "identified_sales_share",
+        "invoices_per_active_identified_customer",
+        "average_identified_purchase_invoice_value",
+        "same_month_credit_to_gross_ratio",
+        "gross_mom_change",
+        "net_mom_change",
+        "gross_yoy_change",
+        "net_yoy_change"
+      ]
+    },
+    {
+      "query": "sql/analysis/repeat_within_60_days.sql",
+      "query_sha256": "bf84ddb915494f917486dfb9d296e461d2118e2809a8d6bfe822f61fcae31fec",
+      "csv": "reports/tables/repeat_within_60_days.csv",
+      "rows": 25,
+      "columns": [
+        "cohort_month",
+        "first_observed_customers",
+        "eligible_complete_follow_up",
+        "incomplete_follow_up",
+        "repeat_customers",
+        "repeat_share"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,110 @@
+{
+  "config_version": "phase_d_v1",
+  "workbook_sha256": "bcbe73b35f5b7babf197fb0cb983a11f5d9ff929078d4aa53d171b1f2df2e980",
+  "canonical_first_at": "2009-12-01 07:45:00",
+  "canonical_last_at": "2011-12-09 12:50:00",
+  "scoring_dates": [
+    {
+      "at": "2010-04-01 00:00:00",
+      "split": "train"
+    },
+    {
+      "at": "2010-05-01 00:00:00",
+      "split": "train"
+    },
+    {
+      "at": "2010-06-01 00:00:00",
+      "split": "train"
+    },
+    {
+      "at": "2010-07-01 00:00:00",
+      "split": "train"
+    },
+    {
+      "at": "2010-08-01 00:00:00",
+      "split": "train"
+    },
+    {
+      "at": "2010-09-01 00:00:00",
+      "split": "train"
+    },
+    {
+      "at": "2010-10-01 00:00:00",
+      "split": "train"
+    },
+    {
+      "at": "2010-11-01 00:00:00",
+      "split": "train"
+    },
+    {
+      "at": "2010-12-01 00:00:00",
+      "split": "train"
+    },
+    {
+      "at": "2011-01-01 00:00:00",
+      "split": "train"
+    },
+    {
+      "at": "2011-02-01 00:00:00",
+      "split": "train"
+    },
+    {
+      "at": "2011-03-01 00:00:00",
+      "split": "train"
+    },
+    {
+      "at": "2011-05-01 00:00:00",
+      "split": "validation"
+    },
+    {
+      "at": "2011-06-01 00:00:00",
+      "split": "validation"
+    },
+    {
+      "at": "2011-08-01 00:00:00",
+      "split": "test"
+    },
+    {
+      "at": "2011-09-01 00:00:00",
+      "split": "test"
+    },
+    {
+      "at": "2011-10-01 00:00:00",
+      "split": "test"
+    }
+  ],
+  "input_file_sha256": {
+    "config/phase_d_splits_v1.json": "9839bd222e0cffa3e4bf63c046b9adcdd203e7ac9b443cda1d50a8991877fde9",
+    "docs/source_selection.md": "c320d75dcc4247fbf150c62425f5e7b5cc26696023deda17361d807189701cff",
+    "docs/classification_rules.md": "3ae8c687b623d7069ac78e2b4f5a49beb00bfbdfa41fa774166558775c542fd3",
+    "src/build_phase_d.py": "3ff534e0fd8166607f0a08a5828e73e297b608bd015ccf4b494f6618b5c6a68c",
+    "docs/feature_dictionary.md": "7fdfae86ed20f93d37ab0b6559b18fc28cbf8c44f19352eeadf75f26a85f4813",
+    "sql/prediction/01_schema.sql": "5cd2f9a86eeb032d52a685de2da6332ec23d4020e653071ec21a0e559a3a2840",
+    "sql/prediction/02_governed_sources.sql": "1f142e1bf9adbc2dfe762484236692e102a7ec2fd36a3d58908b6d681f9f8271",
+    "sql/prediction/03_snapshot_features.sql": "48a14cb0e3b1df465f65efdb52d9f53781b666a1f3e2aa16c950d129cb802664",
+    "sql/prediction/04_outcomes.sql": "271f1fa0ddd3cf43e8ad7f29dfbc7e47cc2ecfa031fa18fdde75a47eebb03f28",
+    "sql/prediction/05_model_export.sql": "31e35fc8e73ed244210c91387b7f08bbe406f18f961f643aca802134b236bc5c"
+  },
+  "export_path": "data/processed/phase_d_model_export.csv",
+  "export_rows": 35507,
+  "export_sha256": "123051237778e7e09bccf20014bc89b838bc6c04e5206a15802161e00ea52e35",
+  "export_columns": [
+    "split_name",
+    "customer_id",
+    "scoring_at",
+    "days_since_last_purchase",
+    "purchase_invoices_30d",
+    "purchase_invoices_60d",
+    "purchase_invoices_90d",
+    "gross_purchase_sales_30d",
+    "gross_purchase_sales_60d",
+    "gross_purchase_sales_90d",
+    "average_purchase_invoice_value_90d",
+    "distinct_products_90d",
+    "days_since_first_observed_purchase",
+    "typical_purchase_gap_days",
+    "purchase_gap_observations",
+    "posted_merchandise_credits_90d",
+    "repeat_purchase_60d"
+  ]
+}

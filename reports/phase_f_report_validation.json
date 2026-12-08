@@ -1,0 +1,143 @@
+{
+  "scope": "PBIR source bindings and dashboard CSVs; Desktop rendering and slicer interactions are separate checks",
+  "passed": 25,
+  "failed": 0,
+  "checks": [
+    {
+      "name": "page bounds Sales overview",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "page bounds Customer retention",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "page bounds Historical account review",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "page bounds Historical model evaluation",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "four required pages",
+      "passed": true,
+      "detail": "Sales overview, Customer retention, Historical account review, Historical model evaluation"
+    },
+    {
+      "name": "visual definitions",
+      "passed": true,
+      "detail": "{'Sales overview': 15, 'Customer retention': 11, 'Historical account review': 10, 'Historical model evaluation': 20}"
+    },
+    {
+      "name": "visual fields exist in model",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "five governed relationships",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "transaction and snapshots disconnected",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "sales full-month page filter",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "evaluation 10% page filter",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "cohort matrix roles and active grouping",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "cohort heatmap leaves missing cells uncolored",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "account list excludes future outcomes",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "capacity-aware list filter",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "review page has two selectors",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "complete month policy",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "complete-month sales and credit signs",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "complete-month ID coverage",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "complete-follow-up 60-day repeat",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "future and partial retention blank",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "frozen review capacities",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "frozen review rank and tie rule",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "frozen equal-month precision",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "frozen full-test interval",
+      "passed": true,
+      "detail": ""
+    }
+  ],
+  "values": {
+    "complete_month_gross_sales": "19085461.187",
+    "complete_month_credit_magnitude": "545566.18",
+    "complete_month_net_sales": "18539895.007",
+    "complete_month_purchase_invoices": "38700",
+    "eligible_60d_follow_up": 5492,
+    "repeat_60d_customers": 2064,
+    "selected_equal_month_precision": "0.7686658453098309",
+    "recency_equal_month_precision": "0.5758282684212315333333333333",
+    "difference_percentage_points": "19.28375768885993666666666667"
+  }
+}

@@ -1,0 +1,70 @@
+table customer_concentration
+	lineageTag: a1a28148-c066-4bbe-973b-5ecf0633a322
+
+	column month_start
+		dataType: dateTime
+		formatString: Long Date
+		lineageTag: 945eb5d1-4304-4c18-993a-9a685c600589
+		summarizeBy: none
+		sourceColumn: month_start
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column identified_customer_count
+		dataType: int64
+		lineageTag: 6e350718-b832-4a6c-98ea-7b6a199ff84c
+		summarizeBy: none
+		sourceColumn: identified_customer_count
+
+	column identified_gross_sales
+		dataType: decimal
+		lineageTag: 4828f078-9d2e-493c-aa68-1deb0056abb4
+		summarizeBy: none
+		sourceColumn: identified_gross_sales
+
+	column top_10_sales
+		dataType: decimal
+		lineageTag: fc82a31a-8bee-457b-aa7e-cece78eaa2e8
+		summarizeBy: none
+		sourceColumn: top_10_sales
+
+	column top_1_percent_sales
+		dataType: decimal
+		lineageTag: 09410243-bb24-4b2c-be49-1c1ab565155f
+		summarizeBy: none
+		sourceColumn: top_1_percent_sales
+
+	column top_10_percent_sales
+		dataType: decimal
+		lineageTag: 9beea7de-7f74-4b7f-b305-6c61d87c6b28
+		summarizeBy: none
+		sourceColumn: top_10_percent_sales
+
+	column top_10_share
+		dataType: double
+		lineageTag: e85f1775-980f-48c7-913a-a4cf36e353fc
+		summarizeBy: none
+		sourceColumn: top_10_share
+
+	column top_1_percent_share
+		dataType: double
+		lineageTag: b0983da1-347a-4b22-a0ea-86e136e0b3a8
+		summarizeBy: none
+		sourceColumn: top_1_percent_share
+
+	column top_10_percent_share
+		dataType: double
+		lineageTag: a82e1dc3-8663-4685-a2df-1f4d793753c9
+		summarizeBy: none
+		sourceColumn: top_10_percent_share
+
+	partition customer_concentration = m
+		mode: import
+		source =
+				ImportCsv("customer_concentration.csv", {
+				    {"month_start", type date}, {"identified_customer_count", Int64.Type},
+				    {"identified_gross_sales", Currency.Type}, {"top_10_sales", Currency.Type},
+				    {"top_1_percent_sales", Currency.Type}, {"top_10_percent_sales", Currency.Type},
+				    {"top_10_share", type number}, {"top_1_percent_share", type number},
+				    {"top_10_percent_share", type number}
+				})

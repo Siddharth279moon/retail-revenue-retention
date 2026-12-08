@@ -1,0 +1,46 @@
+{
+  "source_sha256": "bcbe73b35f5b7babf197fb0cb983a11f5d9ff929078d4aa53d171b1f2df2e980",
+  "month": "2010-12",
+  "coverage": {
+    "Year 2009-2010": {
+      "minimum": "2010-12-01 08:26:00",
+      "maximum": "2010-12-09 20:01:00"
+    },
+    "Year 2010-2011": {
+      "minimum": "2010-12-01 08:26:00",
+      "maximum": "2010-12-23 17:41:00"
+    }
+  },
+  "rows": {
+    "Year 2009-2010": 22523,
+    "Year 2010-2011": 42481
+  },
+  "distinct_row_values": {
+    "Year 2009-2010": 22202,
+    "Year 2010-2011": 41981
+  },
+  "multiplicity_distribution": {
+    "Year 2009-2010": {
+      "1": 21906,
+      "2": 273,
+      "3": 22,
+      "5": 1
+    },
+    "Year 2010-2011": {
+      "1": 41529,
+      "2": 411,
+      "3": 38,
+      "5": 2,
+      "6": 1
+    }
+  },
+  "shared_row_values": 22202,
+  "matched_occurrences": 22523,
+  "first_excess_occurrences": 0,
+  "second_excess_occurrences": 19958,
+  "first_unique_row_values": 0,
+  "second_unique_row_values": 19779,
+  "first_fully_contained_as_multiset": true,
+  "apparent_transaction_keys_with_different_full_multisets": 0,
+  "differing_key_examples": []
+}

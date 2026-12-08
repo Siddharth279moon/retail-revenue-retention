@@ -1,0 +1,39 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
+  "name": "4997c562c290a4c8c5a1",
+  "position": {
+    "x": 50,
+    "y": 885,
+    "z": 19,
+    "height": 165,
+    "width": 1820,
+    "tabOrder": 19
+  },
+  "visual": {
+    "visualType": "textbox",
+    "drillFilterOtherVisuals": true,
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "Full three-month 10% view: selected 76.87%, recency 57.58%, difference +19.28 percentage points; exploratory interval +14.13 to +24.23 points. Interval and probability-quality cards blank for month subsets. The interval is conditional on fitted models and only three observed months. Repeated snapshots, missing IDs, duplicate source rows, and variable wholesale cadence limit generalization. Prediction does not show an outreach effect.",
+                    "textStyle": {
+                      "fontFamily": "Segoe UI",
+                      "fontSize": "18px",
+                      "color": "#354A5C"
+                    }
+                  }
+                ],
+                "horizontalTextAlignment": "left"
+              }
+            ]
+          }
+        }
+      ]
+    }
+  }
+}

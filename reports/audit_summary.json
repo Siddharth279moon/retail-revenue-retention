@@ -1,0 +1,585 @@
+{
+  "source_sha256": "bcbe73b35f5b7babf197fb0cb983a11f5d9ff929078d4aa53d171b1f2df2e980",
+  "sheets": {
+    "Year 2009-2010": {
+      "original_columns": [
+        "Invoice",
+        "StockCode",
+        "Description",
+        "Quantity",
+        "InvoiceDate",
+        "Price",
+        "Customer ID",
+        "Country"
+      ],
+      "rows": 525461,
+      "types": {
+        "Invoice": {
+          "int": 515252,
+          "str": 10209
+        },
+        "StockCode": {
+          "int": 445349,
+          "str": 80112
+        },
+        "Description": {
+          "str": 522530,
+          "NoneType": 2928,
+          "int": 3
+        },
+        "Quantity": {
+          "int": 525461
+        },
+        "InvoiceDate": {
+          "datetime": 525461
+        },
+        "Price": {
+          "float": 519941,
+          "int": 5520
+        },
+        "Customer ID": {
+          "int": 417534,
+          "NoneType": 107927
+        },
+        "Country": {
+          "str": 525461
+        }
+      },
+      "missing": {
+        "Invoice": 0,
+        "StockCode": 0,
+        "Description": 2928,
+        "Quantity": 0,
+        "InvoiceDate": 0,
+        "Price": 0,
+        "Customer ID": 107927,
+        "Country": 0
+      },
+      "monthly_rows": {
+        "2009-12": 45228,
+        "2010-01": 31555,
+        "2010-02": 29388,
+        "2010-03": 41511,
+        "2010-04": 34057,
+        "2010-05": 35323,
+        "2010-06": 39983,
+        "2010-07": 33383,
+        "2010-08": 33306,
+        "2010-09": 42091,
+        "2010-10": 59098,
+        "2010-11": 78015,
+        "2010-12": 22523
+      },
+      "date_min": "2009-12-01 07:45:00",
+      "date_max": "2010-12-09 20:01:00",
+      "missing_customer_ids": 107927,
+      "c_prefix_rows": 10206,
+      "signs": {
+        "quantity": {
+          "positive": 513135,
+          "zero": 0,
+          "negative": 12326,
+          "missing": 0,
+          "unparseable": 0
+        },
+        "price": {
+          "positive": 521771,
+          "zero": 3687,
+          "negative": 3,
+          "missing": 0,
+          "unparseable": 0
+        }
+      },
+      "unusual_stock_codes": 80112,
+      "blank_descriptions": 2928,
+      "special_code_rows": 2782,
+      "possible_non_merchandise_description_rows": 2865,
+      "c_prefix_negative_quantity_rows": 10205,
+      "negative_quantity_without_c_prefix_rows": 2121,
+      "examples": {
+        "unusual_stock_codes": [
+          {
+            "code": "79323P",
+            "description": "PINK CHERRY LIGHTS"
+          },
+          {
+            "code": "79323W",
+            "description": " WHITE CHERRY LIGHTS"
+          },
+          {
+            "code": "48173C",
+            "description": "DOOR MAT BLACK FLOCK "
+          },
+          {
+            "code": "35004B",
+            "description": "SET OF 3 BLACK FLYING DUCKS"
+          },
+          {
+            "code": "84596F",
+            "description": "SMALL MARSHMALLOWS PINK BOWL"
+          },
+          {
+            "code": "84596L",
+            "description": "BISCUITS SMALL BOWL LIGHT BLUE"
+          },
+          {
+            "code": "84507B",
+            "description": "STRIPES DESIGN MONKEY DOLL"
+          },
+          {
+            "code": "84970S",
+            "description": "HANGING HEART ZINC T-LIGHT HOLDER"
+          },
+          {
+            "code": "84031A",
+            "description": "CHARLIE+LOLA RED HOT WATER BOTTLE "
+          },
+          {
+            "code": "84031B",
+            "description": "CHARLIE LOLA BLUE HOT WATER BOTTLE "
+          },
+          {
+            "code": "84032A",
+            "description": "CHARLIE+LOLA PINK HOT WATER BOTTLE"
+          },
+          {
+            "code": "84032B",
+            "description": "CHARLIE + LOLA RED HOT WATER BOTTLE"
+          }
+        ],
+        "special_codes": [
+          {
+            "code": "POST",
+            "description": "POSTAGE"
+          },
+          {
+            "code": "D",
+            "description": "Discount"
+          },
+          {
+            "code": "DOT",
+            "description": "DOTCOM POSTAGE"
+          },
+          {
+            "code": "M",
+            "description": "Manual"
+          },
+          {
+            "code": "BANK CHARGES",
+            "description": " Bank Charges"
+          },
+          {
+            "code": "PADS",
+            "description": "PADS TO MATCH ALL CUSHIONS"
+          },
+          {
+            "code": "ADJUST",
+            "description": "Adjustment by john on 26/01/2010 16"
+          },
+          {
+            "code": "ADJUST",
+            "description": "Adjustment by john on 26/01/2010 17"
+          },
+          {
+            "code": "DCGSSGIRL",
+            "description": null
+          },
+          {
+            "code": "GIFT",
+            "description": null
+          },
+          {
+            "code": "DCGSLBOY",
+            "description": null
+          },
+          {
+            "code": "m",
+            "description": "Manual"
+          }
+        ],
+        "possible_non_merchandise": [
+          {
+            "code": "POST",
+            "description": "POSTAGE"
+          },
+          {
+            "code": "D",
+            "description": "Discount"
+          },
+          {
+            "code": "DOT",
+            "description": "DOTCOM POSTAGE"
+          },
+          {
+            "code": "M",
+            "description": "Manual"
+          },
+          {
+            "code": "21347",
+            "description": "GOTHIC CARRIAGE LANTERN"
+          },
+          {
+            "code": "85168B",
+            "description": "BLACK BAROQUE CARRIAGE CLOCK"
+          },
+          {
+            "code": "85168A",
+            "description": "WHITE BAROQUE CARRIAGE CLOCK"
+          },
+          {
+            "code": "C2",
+            "description": "CARRIAGE"
+          }
+        ],
+        "blank_descriptions": [
+          {
+            "invoice": "489521",
+            "stock_code": "21646"
+          },
+          {
+            "invoice": "489655",
+            "stock_code": "20683"
+          },
+          {
+            "invoice": "489659",
+            "stock_code": "21350"
+          },
+          {
+            "invoice": "489781",
+            "stock_code": "84292"
+          },
+          {
+            "invoice": "489806",
+            "stock_code": "18010"
+          }
+        ],
+        "cancellations": [
+          {
+            "invoice": "C489449",
+            "stock_code": "22087",
+            "quantity": "-12"
+          },
+          {
+            "invoice": "C489449",
+            "stock_code": "85206A",
+            "quantity": "-6"
+          },
+          {
+            "invoice": "C489449",
+            "stock_code": "21895",
+            "quantity": "-4"
+          },
+          {
+            "invoice": "C489449",
+            "stock_code": "21896",
+            "quantity": "-6"
+          },
+          {
+            "invoice": "C489449",
+            "stock_code": "22083",
+            "quantity": "-12"
+          }
+        ]
+      },
+      "unparseable_dates": 0,
+      "multiple_customer_invoices": 0,
+      "provisional_signed_line_total": "9539484.634",
+      "unparseable_line_amount_rows": 0,
+      "duplicate_groups_within_sheet": 6418,
+      "excess_duplicate_rows_within_sheet": 6865
+    },
+    "Year 2010-2011": {
+      "original_columns": [
+        "Invoice",
+        "StockCode",
+        "Description",
+        "Quantity",
+        "InvoiceDate",
+        "Price",
+        "Customer ID",
+        "Country"
+      ],
+      "rows": 541910,
+      "types": {
+        "Invoice": {
+          "int": 532619,
+          "str": 9291
+        },
+        "StockCode": {
+          "str": 54874,
+          "int": 487036
+        },
+        "Description": {
+          "str": 540455,
+          "NoneType": 1454,
+          "int": 1
+        },
+        "Quantity": {
+          "int": 541910
+        },
+        "InvoiceDate": {
+          "datetime": 541910
+        },
+        "Price": {
+          "float": 537406,
+          "int": 4504
+        },
+        "Customer ID": {
+          "int": 406830,
+          "NoneType": 135080
+        },
+        "Country": {
+          "str": 541910
+        }
+      },
+      "missing": {
+        "Invoice": 0,
+        "StockCode": 0,
+        "Description": 1454,
+        "Quantity": 0,
+        "InvoiceDate": 0,
+        "Price": 0,
+        "Customer ID": 135080,
+        "Country": 0
+      },
+      "monthly_rows": {
+        "2010-12": 42481,
+        "2011-01": 35147,
+        "2011-02": 27707,
+        "2011-03": 36748,
+        "2011-04": 29916,
+        "2011-05": 37030,
+        "2011-06": 36874,
+        "2011-07": 39518,
+        "2011-08": 35284,
+        "2011-09": 50226,
+        "2011-10": 60742,
+        "2011-11": 84711,
+        "2011-12": 25526
+      },
+      "date_min": "2010-12-01 08:26:00",
+      "date_max": "2011-12-09 12:50:00",
+      "missing_customer_ids": 135080,
+      "c_prefix_rows": 9288,
+      "signs": {
+        "quantity": {
+          "positive": 531286,
+          "zero": 0,
+          "negative": 10624,
+          "missing": 0,
+          "unparseable": 0
+        },
+        "price": {
+          "positive": 539393,
+          "zero": 2515,
+          "negative": 2,
+          "missing": 0,
+          "unparseable": 0
+        }
+      },
+      "unusual_stock_codes": 54874,
+      "blank_descriptions": 1454,
+      "special_code_rows": 2797,
+      "possible_non_merchandise_description_rows": 3003,
+      "c_prefix_negative_quantity_rows": 9288,
+      "negative_quantity_without_c_prefix_rows": 1336,
+      "examples": {
+        "unusual_stock_codes": [
+          {
+            "code": "85123A",
+            "description": "WHITE HANGING HEART T-LIGHT HOLDER"
+          },
+          {
+            "code": "84406B",
+            "description": "CREAM CUPID HEARTS COAT HANGER"
+          },
+          {
+            "code": "84029G",
+            "description": "KNITTED UNION FLAG HOT WATER BOTTLE"
+          },
+          {
+            "code": "84029E",
+            "description": "RED WOOLLY HOTTIE WHITE HEART."
+          },
+          {
+            "code": "POST",
+            "description": "POSTAGE"
+          },
+          {
+            "code": "82494L",
+            "description": "WOODEN FRAME ANTIQUE WHITE "
+          },
+          {
+            "code": "85099C",
+            "description": "JUMBO  BAG BAROQUE BLACK WHITE"
+          },
+          {
+            "code": "84997B",
+            "description": "RED 3 PIECE RETROSPOT CUTLERY SET"
+          },
+          {
+            "code": "84997C",
+            "description": "BLUE 3 PIECE POLKADOT CUTLERY SET"
+          },
+          {
+            "code": "84519A",
+            "description": "TOMATO CHARLIE+LOLA COASTER SET"
+          },
+          {
+            "code": "85183B",
+            "description": "CHARLIE & LOLA WASTEPAPER BIN FLORA"
+          },
+          {
+            "code": "85071B",
+            "description": "RED CHARLIE+LOLA PERSONAL DOORSIGN"
+          }
+        ],
+        "special_codes": [
+          {
+            "code": "POST",
+            "description": "POSTAGE"
+          },
+          {
+            "code": "D",
+            "description": "Discount"
+          },
+          {
+            "code": "DOT",
+            "description": "DOTCOM POSTAGE"
+          },
+          {
+            "code": "M",
+            "description": "Manual"
+          },
+          {
+            "code": "BANK CHARGES",
+            "description": "Bank Charges"
+          },
+          {
+            "code": "S",
+            "description": "SAMPLES"
+          },
+          {
+            "code": "AMAZONFEE",
+            "description": "AMAZON FEE"
+          },
+          {
+            "code": "m",
+            "description": "Manual"
+          },
+          {
+            "code": "POST",
+            "description": null
+          },
+          {
+            "code": "DCGSSBOY",
+            "description": "BOYS PARTY BAG"
+          },
+          {
+            "code": "DCGSSGIRL",
+            "description": "GIRLS PARTY BAG"
+          },
+          {
+            "code": "DOT",
+            "description": null
+          }
+        ],
+        "possible_non_merchandise": [
+          {
+            "code": "POST",
+            "description": "POSTAGE"
+          },
+          {
+            "code": "D",
+            "description": "Discount"
+          },
+          {
+            "code": "C2",
+            "description": "CARRIAGE"
+          },
+          {
+            "code": "DOT",
+            "description": "DOTCOM POSTAGE"
+          },
+          {
+            "code": "M",
+            "description": "Manual"
+          },
+          {
+            "code": "BANK CHARGES",
+            "description": "Bank Charges"
+          },
+          {
+            "code": "m",
+            "description": "Manual"
+          },
+          {
+            "code": "22501",
+            "description": "reverse 21/5/10 adjustment"
+          }
+        ],
+        "blank_descriptions": [
+          {
+            "invoice": "536414",
+            "stock_code": "22139"
+          },
+          {
+            "invoice": "536545",
+            "stock_code": "21134"
+          },
+          {
+            "invoice": "536547",
+            "stock_code": "37509"
+          },
+          {
+            "invoice": "536546",
+            "stock_code": "22145"
+          },
+          {
+            "invoice": "536552",
+            "stock_code": "20950"
+          }
+        ],
+        "cancellations": [
+          {
+            "invoice": "C536379",
+            "stock_code": "D",
+            "quantity": "-1"
+          },
+          {
+            "invoice": "C536383",
+            "stock_code": "35004C",
+            "quantity": "-1"
+          },
+          {
+            "invoice": "C536391",
+            "stock_code": "22556",
+            "quantity": "-12"
+          },
+          {
+            "invoice": "C536391",
+            "stock_code": "21984",
+            "quantity": "-24"
+          },
+          {
+            "invoice": "C536391",
+            "stock_code": "21983",
+            "quantity": "-24"
+          }
+        ]
+      },
+      "unparseable_dates": 0,
+      "multiple_customer_invoices": 0,
+      "provisional_signed_line_total": "9747765.934",
+      "unparseable_line_amount_rows": 0,
+      "duplicate_groups_within_sheet": 4879,
+      "excess_duplicate_rows_within_sheet": 5268
+    }
+  },
+  "cross_sheet": {
+    "Year 2009-2010 | Year 2010-2011": {
+      "exact_duplicate_groups": 22202,
+      "matched_row_pairs_min_count": 22523
+    }
+  }
+}
