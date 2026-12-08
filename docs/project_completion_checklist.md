@@ -21,9 +21,9 @@
 ## Publication checks
 
 - [x] Git reports 252 eligible files, exactly matching the proposed inventory. Representative credential, environment, raw-data, processed-data, and local binary paths are ignored.
-- [x] Source attribution, relative links, report definitions, candidate sizes, and credential patterns were reviewed. Recheck the exact staged set before committing.
+- [x] Source attribution, relative links, report definitions, candidate sizes, credential patterns, and the exact staged set were reviewed. `git diff --cached --check` passed after trailing blank lines were fixed.
 - [x] Describe the dashboard as owner-confirmed, without claiming assistant inspection or screenshots.
-- [ ] Make a truthful initial commit and publish the reviewed content to the authorized public repository.
+- [x] Created a truthful initial commit and published the reviewed content to the [public repository](https://github.com/Siddharth279moon/retail-revenue-retention) on `main` with a normal push. The remote tree contained the 252 intended files and no excluded local data, credentials, or caches.
 
 The dashboard is owner-confirmed but not independently inspected by the assistant. Clean-machine reproduction remains outstanding. The historical ranking result does not demonstrate an outreach effect.
 
@@ -35,3 +35,4 @@ The dashboard is owner-confirmed but not independently inspected by the assistan
 - A pattern scan of proposed text files found no literal password or token-like assignment; it flagged the configurable Power BI export-folder path and reviewed the local password-generator source without printing values. See the [repository-readiness report](../reports/repository_readiness.md).
 - After the command helper recovered, `git rev-parse` confirmed the project root and no parent repository; Git found 252 eligible untracked files and the intended ignore rules. No expensive pipeline or model phase was rerun.
 - A second isolated Python environment installed the pinned lock file, passed `pip check`, and passed 12 unit tests. Database setup and a full clean-machine pipeline were not rerun.
+- GitHub confirmed a public `main` branch, README and PBIP presence, and the intended source files. All 19 relative README links resolve to tracked files or directories. No dashboard screenshot is claimed.
